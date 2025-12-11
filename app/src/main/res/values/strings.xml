@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">LevelShoesApp</string>
+    <string name="retry">Retry</string>
+    <string name="error">Error</string>
+    <string name="products">Products</string>
+    <string name="add_to_bag">Add to Bag</string>
+    <string name="already_in_bag">Already in Bag</string>
+
+</resources>

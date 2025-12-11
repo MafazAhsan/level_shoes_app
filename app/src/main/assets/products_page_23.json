@@ -1,0 +1,390 @@
+{
+  "title": "Case Study",
+  "products": [
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Bay By Bay ballerina sneakers",
+      "originalPrice": "3,100 AED",
+      "salePrice": "2,976 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/s/ws0lh9zkcdkc_1.jpg",
+        "height": 850,
+        "gender": null
+      },
+      "id": 901085,
+      "discountPercentage": "% 4"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Bay By Bay ballerina sneakers",
+      "originalPrice": "3,100 AED",
+      "salePrice": "3,069 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/s/ws0lh9zkcadu_1.jpg",
+        "gender": null,
+        "width": 607
+      },
+      "id": 901084,
+      "discountPercentage": "% 1"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Royco Le Chat De La Maison sneakers",
+      "originalPrice": "3,100 AED",
+      "salePrice": "2,201 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/s/ws0lx9eama7f_1.jpg",
+        "width": 607,
+        "height": 850
+      },
+      "id": 901083,
+      "discountPercentage": "% 29"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Royco Cherryfic sneakers",
+      "originalPrice": "3,100 AED",
+      "salePrice": "2,852 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/s/ws0lx9drjcsv_1.jpg",
+        "width": 607,
+        "height": 850,
+        "gender": null
+      },
+      "id": 901082,
+      "discountPercentage": "% 8"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Viva Superstar small shopping bag",
+      "originalPrice": "4,950 AED",
+      "salePrice": "4,554 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/b/wb0s12qetex9_1.jpg",
+        "width": 607,
+        "gender": null
+      },
+      "id": 901081,
+      "discountPercentage": "% 8"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Viva Superstar medium shopping bag",
+      "originalPrice": "6,750 AED",
+      "salePrice": "4,185 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/b/wb0s11qetex9_1.jpg",
+        "gender": null,
+        "width": 607,
+        "height": 850
+      },
+      "id": 901080,
+      "discountPercentage": "% 38"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Viva Superstar large shopping bag",
+      "originalPrice": "8,000 AED",
+      "salePrice": "6,080 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/b/wb0s10qetex9_1.jpg",
+        "gender": null,
+        "width": 607
+      },
+      "id": 901079,
+      "discountPercentage": "% 24"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Nellcôte mini shopping bag",
+      "originalPrice": "7,600 AED",
+      "salePrice": "5,852 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/b/wb0r89jetrdx_1.jpg",
+        "gender": null
+      },
+      "id": 901076,
+      "discountPercentage": "% 23"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Nellcôte mini shopping bag",
+      "originalPrice": "7,600 AED",
+      "salePrice": "4,028 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/b/wb0r89jet0to_1.jpg",
+        "height": 850,
+        "gender": null,
+        "width": 607
+      },
+      "id": 901075,
+      "discountPercentage": "% 47"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "The Chloé Iconic belt",
+      "originalPrice": "4,600 AED",
+      "salePrice": "3,220 AED",
+      "brandName": "Chloé",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/chc25uc019cb7-9dc_1.jpg",
+        "gender": null,
+        "height": 850,
+        "width": 607
+      },
+      "id": 900410,
+      "discountPercentage": "% 30"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Horsebit 1955 Soft small top-handle bag",
+      "originalPrice": "12,100 AED",
+      "salePrice": "10,043 AED",
+      "brandName": "Gucci",
+      "image": {
+        "width": 607,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/1/815206fad6l9758_1.jpg",
+        "height": 850
+      },
+      "id": 900401,
+      "discountPercentage": "% 17"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Horsebit 1955 Soft small shoulder bag",
+      "originalPrice": "12,100 AED",
+      "salePrice": "9,680 AED",
+      "brandName": "Gucci",
+      "image": {
+        "height": 850,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/1/815205fad6l9758_1.jpg",
+        "width": 607
+      },
+      "id": 900399,
+      "discountPercentage": "% 20"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Horsebit 1955 Soft small shoulder bag",
+      "originalPrice": "13,500 AED",
+      "salePrice": "7,020 AED",
+      "brandName": "Gucci",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/1/815205aaefh2718_1.jpg",
+        "gender": null,
+        "height": 850
+      },
+      "id": 900398,
+      "discountPercentage": "% 48"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Horsebit 1955 Soft medium shoulder bag",
+      "originalPrice": "13,500 AED",
+      "salePrice": "8,505 AED",
+      "brandName": "Gucci",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/1/815178fad6l9758_1.jpg",
+        "height": 850,
+        "width": 607,
+        "gender": null
+      },
+      "id": 900397,
+      "discountPercentage": "% 37"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Horsebit 1955 Soft medium shoulder bag",
+      "originalPrice": "14,900 AED",
+      "salePrice": "8,046 AED",
+      "brandName": "Gucci",
+      "image": {
+        "height": 850,
+        "width": 607,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/1/815178aaefh2718_1.jpg"
+      },
+      "id": 900396,
+      "discountPercentage": "% 46"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "The Chloé Roses bandeau scarf",
+      "originalPrice": "890 AED",
+      "salePrice": "729 AED",
+      "brandName": "Chloé",
+      "image": {
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/chc25ut078chs-6bi_1.jpg",
+        "width": 607,
+        "height": 850
+      },
+      "id": 899838,
+      "discountPercentage": "% 18"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "The Chloé Shells necklace",
+      "originalPrice": "2,100 AED",
+      "salePrice": "1,806 AED",
+      "brandName": "Chloé",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/chc25ufo56syp-9dc_1.jpg",
+        "gender": null,
+        "height": 850
+      },
+      "id": 899836,
+      "discountPercentage": "% 14"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "The Chloé Shells pendant necklace",
+      "originalPrice": "2,750 AED",
+      "salePrice": "2,722 AED",
+      "brandName": "Chloé",
+      "image": {
+        "height": 850,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/chc25ufo22lbr-9dc_1.jpg",
+        "gender": null
+      },
+      "id": 899835,
+      "discountPercentage": "% 1"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "The Chloé Shells earrings",
+      "originalPrice": "1,980 AED",
+      "salePrice": "1,762 AED",
+      "brandName": "Chloé",
+      "image": {
+        "gender": null,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/chc25ufe38syp-9dc_1.jpg",
+        "height": 850
+      },
+      "id": 899834,
+      "discountPercentage": "% 11"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "The Chloé Sunset bucket hat",
+      "originalPrice": "2,300 AED",
+      "salePrice": "1,242 AED",
+      "brandName": "Chloé",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/chc25ud024crb-6f0_1.jpg",
+        "gender": null,
+        "height": 850
+      },
+      "id": 899833,
+      "discountPercentage": "% 46"
+    }
+  ],
+  "pagination": {
+    "totalCount": 493,
+    "page": 23,
+    "size": 20
+  }
+}

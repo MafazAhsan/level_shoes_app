@@ -1,0 +1,435 @@
+{
+  "title": "Case Study",
+  "products": [
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Lou shoulder bag",
+      "originalPrice": "2,510 AED",
+      "salePrice": "2,284 AED",
+      "brandName": "ANINE BING",
+      "image": {
+        "gender": null,
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/a/-/a-13-11445-blk1_1.jpg"
+      },
+      "id": 898290,
+      "discountPercentage": "% 9"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Sweetie Jane ballerinas",
+      "originalPrice": "2,900 AED",
+      "salePrice": "2,610 AED",
+      "brandName": "Christian Louboutin",
+      "image": {
+        "gender": null,
+        "height": 850,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/1/2/1250987b439_1.jpg"
+      },
+      "id": 895627,
+      "discountPercentage": "% 10"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Softbit large shoulder bag",
+      "originalPrice": "13,050 AED",
+      "salePrice": "8,612 AED",
+      "brandName": "Gucci",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/837466aaeao1000_1.jpg",
+        "width": 607,
+        "gender": null,
+        "height": 850
+      },
+      "id": 893423,
+      "discountPercentage": "% 34"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Mercer distressed satchel",
+      "originalPrice": "5,200 AED",
+      "salePrice": "2,912 AED",
+      "brandName": "Tory Burch",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/1/6/165150-001_1.jpg",
+        "width": 607,
+        "gender": null,
+        "height": 850
+      },
+      "id": 875966,
+      "discountPercentage": "% 44"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "EXCLUSIVE"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Everyday convertible sandals",
+      "originalPrice": "1,610 AED",
+      "salePrice": "1,062 AED",
+      "brandName": "VICE VERSA",
+      "image": {
+        "width": 607,
+        "gender": null,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/v/v/vvesbl050-120-black_1.jpg"
+      },
+      "id": 897828,
+      "discountPercentage": "% 34"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Mariah sandals",
+      "originalPrice": "620 AED",
+      "salePrice": "372 AED",
+      "brandName": "Tony Bianco",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/m/a/mariah-goname_1.jpg"
+      },
+      "id": 898295,
+      "discountPercentage": "% 40"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "ONLINE EXCLUSIVE"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Lucia classic top handle bag",
+      "originalPrice": "500 AED",
+      "salePrice": "339 AED",
+      "brandName": "JW PEI",
+      "image": {
+        "height": 850,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/2/t/2t68-2-white_1.jpg",
+        "gender": null
+      },
+      "id": 896433,
+      "discountPercentage": "% 32"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Taurus Dumpling tote bag",
+      "originalPrice": "3,610 AED",
+      "salePrice": "3,068 AED",
+      "brandName": "Neous",
+      "image": {
+        "height": 850,
+        "gender": null,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/0/0/00060b23a23-drkclt_1.jpg"
+      },
+      "id": 897114,
+      "discountPercentage": "% 15"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Miller slingback pumps",
+      "originalPrice": "6,300 AED",
+      "salePrice": "5,922 AED",
+      "brandName": "Saint Laurent",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/831087aadaa2211_1.jpg",
+        "gender": null,
+        "width": 607,
+        "height": 850
+      },
+      "id": 894572,
+      "discountPercentage": "% 6"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Nama sneakers",
+      "originalPrice": "3,300 AED",
+      "salePrice": "2,210 AED",
+      "brandName": "Chloé",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/chc22s579y0-6c8_1.jpg",
+        "height": 850,
+        "gender": null
+      },
+      "id": 889902,
+      "discountPercentage": "% 33"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "ONLINE EXCLUSIVE"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Slim oval sunglasses",
+      "originalPrice": "1,490 AED",
+      "salePrice": "1,192 AED",
+      "brandName": "LOEWE",
+      "image": {
+        "height": 850,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/l/w/lw40156u-72e_1.jpg",
+        "width": 607
+      },
+      "id": 884240,
+      "discountPercentage": "% 20"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "ONLINE EXCLUSIVE"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Jeremy baseball cap",
+      "originalPrice": "260 AED",
+      "salePrice": "140 AED",
+      "brandName": "ANINE BING",
+      "image": {
+        "height": 850,
+        "width": 607,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/a/-/a-12-10929-gry1_1.jpg"
+      },
+      "id": 898291,
+      "discountPercentage": "% 46"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Gucci Cub3d sneakers",
+      "originalPrice": "5,150 AED",
+      "salePrice": "3,656 AED",
+      "brandName": "Gucci",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/2/828059faeiv8149_1.jpg",
+        "width": 607,
+        "height": 850,
+        "gender": null
+      },
+      "id": 898304,
+      "discountPercentage": "% 29"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Woven leather mules",
+      "originalPrice": "610 AED",
+      "salePrice": "488 AED",
+      "brandName": "Dragon Diffusion",
+      "image": {
+        "gender": null,
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/5/1/5110-drkbwn_1.jpg"
+      },
+      "id": 894715,
+      "discountPercentage": "% 20"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Bamboo triple jump big tote bag",
+      "originalPrice": "1,940 AED",
+      "salePrice": "1,610 AED",
+      "brandName": "Dragon Diffusion",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/8/8810-drkbwn_1.jpg",
+        "height": 850,
+        "gender": null,
+        "width": 607
+      },
+      "id": 875323,
+      "discountPercentage": "% 17"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Gaby mini vanity bag",
+      "originalPrice": "8,100 AED",
+      "salePrice": "5,022 AED",
+      "brandName": "Saint Laurent",
+      "image": {
+        "height": 850,
+        "gender": null,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/7/6/7667311el073798_1.jpg"
+      },
+      "id": 886134,
+      "discountPercentage": "% 38"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Princetown slippers",
+      "originalPrice": "4,050 AED",
+      "salePrice": "2,470 AED",
+      "brandName": "Gucci",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/0/802163fab103046_1.jpg",
+        "width": 607,
+        "height": 850,
+        "gender": null
+      },
+      "id": 896457,
+      "discountPercentage": "% 39"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Cleo crystal-embellished sandals",
+      "originalPrice": "6,200 AED",
+      "salePrice": "5,828 AED",
+      "brandName": "René Caovilla",
+      "image": {
+        "height": 850,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/1/c12503-105-r001o100_1.jpg",
+        "width": 607
+      },
+      "id": 894537,
+      "discountPercentage": "% 6"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Bon Bon bucket bag",
+      "originalPrice": "4,400 AED",
+      "salePrice": "3,564 AED",
+      "brandName": "Jimmy Choo",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/j/0/j000175569_1.jpg",
+        "gender": null
+      },
+      "id": 866486,
+      "discountPercentage": "% 19"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Avenue pouch",
+      "originalPrice": "2,900 AED",
+      "salePrice": "2,436 AED",
+      "brandName": "Jimmy Choo",
+      "image": {
+        "gender": null,
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/j/0/j000174515_1.jpg"
+      },
+      "id": 880817,
+      "discountPercentage": "% 16"
+    }
+  ],
+  "pagination": {
+    "totalCount": 493,
+    "page": 13,
+    "size": 20
+  }
+}

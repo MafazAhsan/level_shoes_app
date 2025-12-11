@@ -1,0 +1,269 @@
+{
+  "title": "Case Study",
+  "products": [
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Leather sandals",
+      "originalPrice": "3,300 AED",
+      "salePrice": "2,112 AED",
+      "brandName": "Chloé",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/chc25u10pry-20o_1.jpg",
+        "width": 607,
+        "height": 850,
+        "gender": null
+      },
+      "id": 898325,
+      "discountPercentage": "% 36"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Isla espadrilles",
+      "originalPrice": "2,800 AED",
+      "salePrice": "2,296 AED",
+      "brandName": "Chloé",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/chc25u10mrg-243_1.jpg"
+      },
+      "id": 898323,
+      "discountPercentage": "% 18"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Maxime wedge sandals",
+      "originalPrice": "4,500 AED",
+      "salePrice": "3,870 AED",
+      "brandName": "Chloé",
+      "image": {
+        "width": 607,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/chc25u10glu-001_1.jpg",
+        "height": 850
+      },
+      "id": 898322,
+      "discountPercentage": "% 14"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Maxime wedge sandals",
+      "originalPrice": "4,200 AED",
+      "salePrice": "2,813 AED",
+      "brandName": "Chloé",
+      "image": {
+        "height": 850,
+        "width": 607,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/chc25u09zrt-6v7_1.jpg"
+      },
+      "id": 898321,
+      "discountPercentage": "% 33"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Jelly sandals",
+      "originalPrice": "2,300 AED",
+      "salePrice": "2,277 AED",
+      "brandName": "Chloé",
+      "image": {
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/chc25u09vrq-6v7_1.jpg",
+        "width": 607,
+        "height": 850
+      },
+      "id": 898320,
+      "discountPercentage": "% 1"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Nama sneakers",
+      "originalPrice": "3,450 AED",
+      "salePrice": "2,760 AED",
+      "brandName": "Chloé",
+      "image": {
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/chc25u00rsa-619_1.jpg",
+        "height": 850,
+        "width": 607
+      },
+      "id": 898316,
+      "discountPercentage": "% 20"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Woody flat sandals",
+      "originalPrice": "2,000 AED",
+      "salePrice": "1,680 AED",
+      "brandName": "Chloé",
+      "image": {
+        "width": 607,
+        "gender": null,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/chc23u188ef-6k5_1.jpg"
+      },
+      "id": 898315,
+      "discountPercentage": "% 16"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Logo bag charm",
+      "originalPrice": "910 AED",
+      "salePrice": "455 AED",
+      "brandName": "Chloé",
+      "image": {
+        "height": 850,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/ch25uk143p49-6i0_1.jpg",
+        "width": 607
+      },
+      "id": 898313,
+      "discountPercentage": "% 50"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Logo bag charm",
+      "originalPrice": "910 AED",
+      "salePrice": "591 AED",
+      "brandName": "Chloé",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/ch25uk143p49-22j_1.jpg"
+      },
+      "id": 898312,
+      "discountPercentage": "% 35"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Crush slingback pumps",
+      "originalPrice": "620 AED",
+      "salePrice": "403 AED",
+      "brandName": "Tony Bianco",
+      "image": {
+        "width": 607,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/r/crush-brnlpd_1.jpg",
+        "height": 850
+      },
+      "id": 898294,
+      "discountPercentage": "% 35"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Quella slingback sandals",
+      "originalPrice": "690 AED",
+      "salePrice": "586 AED",
+      "brandName": "Tony Bianco",
+      "image": {
+        "height": 850,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/q/u/quella-brycnl_1.jpg",
+        "gender": null
+      },
+      "id": 898011,
+      "discountPercentage": "% 15"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Quella slingback sandals",
+      "originalPrice": "690 AED",
+      "salePrice": "420 AED",
+      "brandName": "Tony Bianco",
+      "image": {
+        "width": 607,
+        "gender": null,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/q/u/quella-blkptn_1.jpg"
+      },
+      "id": 898010,
+      "discountPercentage": "% 39"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Kitana mules",
+      "originalPrice": "620 AED",
+      "salePrice": "384 AED",
+      "brandName": "Tony Bianco",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/k/i/kitana-dovnpa_1.jpg",
+        "gender": null,
+        "height": 850
+      },
+      "id": 898009,
+      "discountPercentage": "% 38"
+    }
+  ],
+  "pagination": {
+    "totalCount": 493,
+    "page": 25,
+    "size": 20
+  }
+}

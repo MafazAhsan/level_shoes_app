@@ -1,0 +1,389 @@
+{
+  "title": "Case Study",
+  "products": [
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Bowow sandals",
+      "originalPrice": "4,500 AED",
+      "salePrice": "4,095 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "gender": null,
+        "height": 850,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/s/ws0ma6ddt0no_1.jpg"
+      },
+      "id": 903437,
+      "discountPercentage": "% 9"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "VLogo Signature bag charm",
+      "originalPrice": "1,400 AED",
+      "salePrice": "1,204 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/p/wp0al7qxbkm5_1.jpg",
+        "height": 850,
+        "width": 607,
+        "gender": null
+      },
+      "id": 903435,
+      "discountPercentage": "% 14"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Small Saffiano leather wallet",
+      "originalPrice": "2,750 AED",
+      "salePrice": "2,090 AED",
+      "brandName": "Prada",
+      "image": {
+        "width": 607,
+        "gender": null,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/1/m/1ml050qhhf0bqt_1.jpg"
+      },
+      "id": 902824,
+      "discountPercentage": "% 24"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Totissima medium reversible tote bag",
+      "originalPrice": "9,900 AED",
+      "salePrice": "9,306 AED",
+      "brandName": "Gucci",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/839112aafeq6258_1.jpg"
+      },
+      "id": 902639,
+      "discountPercentage": "% 6"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Printed silk carré",
+      "originalPrice": "2,150 AED",
+      "salePrice": "2,150 AED",
+      "brandName": "Gucci",
+      "image": {
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/8302463g0099967_1.jpg",
+        "width": 607,
+        "gender": null
+      },
+      "id": 902637
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Printed silk carré",
+      "originalPrice": "2,150 AED",
+      "salePrice": "1,870 AED",
+      "brandName": "Gucci",
+      "image": {
+        "height": 850,
+        "gender": null,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/8302463g0095972_1.jpg"
+      },
+      "id": 902636,
+      "discountPercentage": "% 13"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Horsebit mid-heel sandals",
+      "originalPrice": "3,500 AED",
+      "salePrice": "1,855 AED",
+      "brandName": "Gucci",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/837121dkt008106_1.jpg",
+        "gender": null,
+        "height": 850,
+        "width": 607
+      },
+      "id": 902635,
+      "discountPercentage": "% 47"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Gigi loafers",
+      "originalPrice": "3,850 AED",
+      "salePrice": "2,502 AED",
+      "brandName": "Gucci",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/832633aaeqy3706_1.jpg",
+        "width": 607,
+        "gender": null,
+        "height": 850
+      },
+      "id": 902634,
+      "discountPercentage": "% 35"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Bowow pumps",
+      "originalPrice": "5,250 AED",
+      "salePrice": "3,045 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/s/ws0lb5etl0no_1.jpg",
+        "height": 850,
+        "width": 607,
+        "gender": null
+      },
+      "id": 902595,
+      "discountPercentage": "% 42"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Rockstud Spike small shoulder bag",
+      "originalPrice": "9,850 AED",
+      "salePrice": "5,811 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/b/wb0123iewces_1.jpg",
+        "height": 850,
+        "gender": null
+      },
+      "id": 902594,
+      "discountPercentage": "% 41"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Gigi loafers",
+      "originalPrice": "3,850 AED",
+      "salePrice": "3,349 AED",
+      "brandName": "Gucci",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/832633aaeqy8351_1.jpg",
+        "height": 850,
+        "gender": null
+      },
+      "id": 901780,
+      "discountPercentage": "% 13"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Horsebit mid-heel sandals",
+      "originalPrice": "3,500 AED",
+      "salePrice": "3,185 AED",
+      "brandName": "Gucci",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/7/7/771603dkt007100_1.jpg",
+        "height": 850,
+        "width": 607,
+        "gender": null
+      },
+      "id": 901776,
+      "discountPercentage": "% 9"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Gigi loafers",
+      "originalPrice": "3,850 AED",
+      "salePrice": "2,348 AED",
+      "brandName": "Gucci",
+      "image": {
+        "width": 607,
+        "gender": null,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/832633aaeqy1000_1.jpg"
+      },
+      "id": 901773,
+      "discountPercentage": "% 39"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Bowow slingback pumps",
+      "originalPrice": "4,400 AED",
+      "salePrice": "4,136 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/s/ws0mx5ddt0no_1.jpg",
+        "gender": null,
+        "width": 607,
+        "height": 850
+      },
+      "id": 901763,
+      "discountPercentage": "% 6"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Bowow slingback pumps",
+      "originalPrice": "4,650 AED",
+      "salePrice": "2,604 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "width": 607,
+        "gender": null,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/s/ws0mx4qljr1v_1.jpg"
+      },
+      "id": 901761,
+      "discountPercentage": "% 44"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Ladycrush sandals",
+      "originalPrice": "4,250 AED",
+      "salePrice": "2,677 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "gender": null,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/s/ws0ld0ddt0no_1.jpg",
+        "height": 850
+      },
+      "id": 901760,
+      "discountPercentage": "% 37"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Valet Du Roi slingback pumps",
+      "originalPrice": "4,500 AED",
+      "salePrice": "2,880 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "gender": null,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/s/ws0mh9ddtaha_1.jpg",
+        "width": 607
+      },
+      "id": 901759,
+      "discountPercentage": "% 36"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Bowow sandals",
+      "originalPrice": "4,500 AED",
+      "salePrice": "2,610 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "width": 607,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/s/ws0ma6ddt098_1.jpg",
+        "height": 850
+      },
+      "id": 901758,
+      "discountPercentage": "% 42"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Viva Superstar crossbody bag",
+      "originalPrice": "8,500 AED",
+      "salePrice": "5,270 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "height": 850,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/b/wb0r86ptjr4v_1.jpg",
+        "gender": null
+      },
+      "id": 901087,
+      "discountPercentage": "% 38"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Bowow pumps",
+      "originalPrice": "5,250 AED",
+      "salePrice": "3,412 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/s/ws0lb5etl098_1.jpg",
+        "width": 607,
+        "gender": null,
+        "height": 850
+      },
+      "id": 901086,
+      "discountPercentage": "% 35"
+    }
+  ],
+  "pagination": {
+    "totalCount": 493,
+    "page": 22,
+    "size": 20
+  }
+}

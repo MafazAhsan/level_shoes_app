@@ -1,0 +1,429 @@
+{
+  "title": "Case Study",
+  "products": [
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "India 12.00 bag",
+      "originalPrice": "17,680 AED",
+      "salePrice": "12,199 AED",
+      "brandName": "The Row",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/1/w1595-l81-dmoas_1.jpg",
+        "gender": null,
+        "height": 850
+      },
+      "id": 904343,
+      "discountPercentage": "% 31"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Crochet mini bucket bag",
+      "originalPrice": "8,900 AED",
+      "salePrice": "8,277 AED",
+      "brandName": "Prada",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/1/b/1be068ovz2mhaf0002v_1.jpg",
+        "height": 850,
+        "gender": null
+      },
+      "id": 903806,
+      "discountPercentage": "% 7"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Vy slide sandals",
+      "originalPrice": "1,590 AED",
+      "salePrice": "1,287 AED",
+      "brandName": "Alexander Wang",
+      "image": {
+        "gender": null,
+        "height": 850,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/3/0/30225s013-001_1.jpg"
+      },
+      "id": 902529,
+      "discountPercentage": "% 19"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Antigona Toy Lock bag",
+      "originalPrice": "6,900 AED",
+      "salePrice": "4,899 AED",
+      "brandName": "Givenchy",
+      "image": {
+        "height": 850,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/b/b/bb511gb13a001_1.jpg",
+        "width": 607
+      },
+      "id": 901057,
+      "discountPercentage": "% 29"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Athena Mary Jane espadrilles",
+      "originalPrice": "480 AED",
+      "salePrice": "451 AED",
+      "brandName": "Luna",
+      "image": {
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/a/t/athena-852_1.jpg",
+        "height": 850,
+        "width": 607
+      },
+      "id": 904147,
+      "discountPercentage": "% 6"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Slim round sunglasses",
+      "originalPrice": "1,390 AED",
+      "salePrice": "1,000 AED",
+      "brandName": "LOEWE",
+      "image": {
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/l/w/lw40147i-5442e_1.jpg",
+        "width": 607,
+        "gender": null
+      },
+      "id": 819210,
+      "discountPercentage": "% 28"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Lina crossbody bag",
+      "originalPrice": "6,000 AED",
+      "salePrice": "5,640 AED",
+      "brandName": "Khaite",
+      "image": {
+        "gender": null,
+        "height": 850,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/h/4/h4010-877-469_1.jpg"
+      },
+      "id": 897669,
+      "discountPercentage": "% 6"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Hibiscus 105 sandals",
+      "originalPrice": "3,950 AED",
+      "salePrice": "3,357 AED",
+      "brandName": "Aquazzura",
+      "image": {
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/h/i/hibhigs0-sue-stw_1.jpg",
+        "gender": null,
+        "width": 607
+      },
+      "id": 898703,
+      "discountPercentage": "% 15"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Open-toe leather mules",
+      "originalPrice": "2,250 AED",
+      "salePrice": "1,665 AED",
+      "brandName": "Dries Van Noten",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/s/ws251-1561-h75-704_1.jpg",
+        "gender": null,
+        "height": 850,
+        "width": 607
+      },
+      "id": 906435,
+      "discountPercentage": "% 26"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Wander matelassé small hobo bag",
+      "originalPrice": "10,500 AED",
+      "salePrice": "6,825 AED",
+      "brandName": "Miu Miu",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/5/b/5bc125ooyan88f0035v_1.jpg",
+        "gender": null,
+        "height": 850
+      },
+      "id": 903635,
+      "discountPercentage": "% 35"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Ciela 45 mules",
+      "originalPrice": "3,100 AED",
+      "salePrice": "2,201 AED",
+      "brandName": "Jimmy Choo",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/j/0/j000176703_1.jpg",
+        "width": 607,
+        "height": 850,
+        "gender": null
+      },
+      "id": 907062,
+      "discountPercentage": "% 29"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "PRE-LAUNCH"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Belle Vivier slingback pumps",
+      "originalPrice": "3,880 AED",
+      "salePrice": "2,560 AED",
+      "brandName": "Roger Vivier",
+      "image": {
+        "gender": null,
+        "height": 850,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/r/v/rvw00625601d1p-1f33_1.jpg"
+      },
+      "id": 899317,
+      "discountPercentage": "% 34"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Small Sicily handbag",
+      "originalPrice": "5,700 AED",
+      "salePrice": "3,648 AED",
+      "brandName": "Dolce&Gabbana",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/b/b/bb7116b100180001_1.jpg"
+      },
+      "id": 880073,
+      "discountPercentage": "% 36"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Aventure nappa leather bag",
+      "originalPrice": "10,500 AED",
+      "salePrice": "5,250 AED",
+      "brandName": "Miu Miu",
+      "image": {
+        "gender": null,
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/5/b/5bc182ooo2bblf0002v_1.jpg"
+      },
+      "id": 883141,
+      "discountPercentage": "% 50"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Brushed leather slide sandals",
+      "originalPrice": "3,350 AED",
+      "salePrice": "2,144 AED",
+      "brandName": "Prada",
+      "image": {
+        "gender": null,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/1/x/1xx768005055f0002f_1.jpg",
+        "height": 850
+      },
+      "id": 903624,
+      "discountPercentage": "% 36"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Sicily elongated handbag",
+      "originalPrice": "7,000 AED",
+      "salePrice": "3,570 AED",
+      "brandName": "Dolce&Gabbana",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/b/b/bb7652b100180999_1.jpg",
+        "height": 850,
+        "gender": null
+      },
+      "id": 903643,
+      "discountPercentage": "% 49"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Bianca slippers",
+      "originalPrice": "3,650 AED",
+      "salePrice": "2,847 AED",
+      "brandName": "Amina Muaddi",
+      "image": {
+        "width": 607,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/b/i/biancaslipper95-pabssh_1.jpg",
+        "height": 850
+      },
+      "id": 899335,
+      "discountPercentage": "% 22"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Lori baguette bag",
+      "originalPrice": "6,800 AED",
+      "salePrice": "5,644 AED",
+      "brandName": "Khaite",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/h/2/h2045-877-200_1.jpg",
+        "height": 850,
+        "width": 607,
+        "gender": null
+      },
+      "id": 897668,
+      "discountPercentage": "% 17"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Tia micro weaved clutch",
+      "originalPrice": "1,870 AED",
+      "salePrice": "1,701 AED",
+      "brandName": "THEMOIRè",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/t/m/tmss25tmwp81-shell_1.jpg",
+        "height": 850,
+        "gender": null,
+        "width": 607
+      },
+      "id": 898720,
+      "discountPercentage": "% 9"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "New Vara buckle loafers",
+      "originalPrice": "3,040 AED",
+      "salePrice": "1,641 AED",
+      "brandName": "Ferragamo",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/0/3/030627-779039_1.jpg",
+        "height": 850,
+        "width": 607,
+        "gender": null
+      },
+      "id": 898686,
+      "discountPercentage": "% 46"
+    }
+  ],
+  "pagination": {
+    "totalCount": 493,
+    "page": 3,
+    "size": 20
+  }
+}

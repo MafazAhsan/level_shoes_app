@@ -1,0 +1,428 @@
+{
+  "title": "Case Study",
+  "products": [
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "VLogo Signature wedge sandals",
+      "originalPrice": "4,250 AED",
+      "salePrice": "4,207 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/s/ws0ly9dtwgf9_1.jpg",
+        "height": 850,
+        "width": 607
+      },
+      "id": 892644,
+      "discountPercentage": "% 1"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Frankie 45 mules",
+      "originalPrice": "2,680 AED",
+      "salePrice": "1,527 AED",
+      "brandName": "Malone Souliers",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/f/r/frankie45-30-agdagd_1.jpg",
+        "gender": null
+      },
+      "id": 897263,
+      "discountPercentage": "% 43"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Softbit small shoulder bag",
+      "originalPrice": "11,250 AED",
+      "salePrice": "9,787 AED",
+      "brandName": "Gucci",
+      "image": {
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/837467aaeao2718_1.jpg",
+        "gender": null,
+        "width": 607
+      },
+      "id": 893428,
+      "discountPercentage": "% 13"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "VLogo Signature Cherryfic pouch",
+      "originalPrice": "2,600 AED",
+      "salePrice": "2,444 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/p/wp0ak4cjrr9f_1.jpg",
+        "gender": null
+      },
+      "id": 895641,
+      "discountPercentage": "% 6"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Asaas sandals",
+      "originalPrice": "730 AED",
+      "salePrice": "730 AED",
+      "brandName": "Tamashee",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/1/4/1446h-w-asaas-peach_1.jpg",
+        "gender": null,
+        "width": 607,
+        "height": 850
+      },
+      "id": 896428
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Air Jordan 1 Low sneakers",
+      "originalPrice": "680 AED",
+      "salePrice": "489 AED",
+      "brandName": "Nike",
+      "image": {
+        "width": 607,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/d/c/dc0774-112_1.jpg",
+        "height": 850
+      },
+      "id": 894527,
+      "discountPercentage": "% 28"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "T-Lock top handle bag",
+      "originalPrice": "5,300 AED",
+      "salePrice": "4,399 AED",
+      "brandName": "TOTEME",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/2/3/234-wlgbg427-le0030-106_1.jpg",
+        "height": 850,
+        "gender": null
+      },
+      "id": 880060,
+      "discountPercentage": "% 17"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Sicily crossbody bag",
+      "originalPrice": "8,400 AED",
+      "salePrice": "4,620 AED",
+      "brandName": "Dolce&Gabbana",
+      "image": {
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/b/b/bb7800b73218i481_1.jpg",
+        "height": 850,
+        "width": 607
+      },
+      "id": 879250,
+      "discountPercentage": "% 45"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Vivi 65 mules",
+      "originalPrice": "4,500 AED",
+      "salePrice": "3,600 AED",
+      "brandName": "Jimmy Choo",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/j/0/j000174119_1.jpg",
+        "gender": null,
+        "width": 607,
+        "height": 850
+      },
+      "id": 880815,
+      "discountPercentage": "% 20"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Rockstud sandals",
+      "originalPrice": "4,050 AED",
+      "salePrice": "2,672 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/s/ws0lt4hjqzj2_1.jpg",
+        "gender": null,
+        "width": 607
+      },
+      "id": 888174,
+      "discountPercentage": "% 34"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "EXCLUSIVE"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Klara woven tote bag",
+      "originalPrice": "1,580 AED",
+      "salePrice": "1,058 AED",
+      "brandName": "Loeffler Randall",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/k/l/klara-swl-chdes_1.jpg",
+        "width": 607,
+        "gender": null,
+        "height": 850
+      },
+      "id": 884253,
+      "discountPercentage": "% 33"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "GG Marmont super mini bag",
+      "originalPrice": "5,650 AED",
+      "salePrice": "5,424 AED",
+      "brandName": "Gucci",
+      "image": {
+        "gender": null,
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/4/7/476433dtdhd6705_1.jpg"
+      },
+      "id": 887494,
+      "discountPercentage": "% 4"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Floraine flat sandals",
+      "originalPrice": "4,560 AED",
+      "salePrice": "3,648 AED",
+      "brandName": "René Caovilla",
+      "image": {
+        "width": 607,
+        "gender": null,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/1/c12504-010-r001v233_1.jpg"
+      },
+      "id": 894535,
+      "discountPercentage": "% 20"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Ines Sport slide sandals",
+      "originalPrice": "1,790 AED",
+      "salePrice": "1,396 AED",
+      "brandName": "Tory Burch",
+      "image": {
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/1/6/167709-700_1.jpg",
+        "width": 607,
+        "gender": null
+      },
+      "id": 896404,
+      "discountPercentage": "% 22"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Tara small shoulder bag",
+      "originalPrice": "11,770 AED",
+      "salePrice": "7,885 AED",
+      "brandName": "Tom Ford",
+      "image": {
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/l/1/l1870-lcl490g-1n001_1.jpg",
+        "gender": null,
+        "width": 607
+      },
+      "id": 896403,
+      "discountPercentage": "% 33"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Alexandra petite clutch",
+      "originalPrice": "1,610 AED",
+      "salePrice": "966 AED",
+      "brandName": "Studio Amelia",
+      "image": {
+        "width": 607,
+        "gender": null,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/b/5/b548cfs-grn_1.jpg"
+      },
+      "id": 889861,
+      "discountPercentage": "% 40"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Suede loafers",
+      "originalPrice": "3,075 AED",
+      "salePrice": "2,736 AED",
+      "brandName": "Tod's",
+      "image": {
+        "height": 850,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/x/x/xxw92k0hz00u8cv623_1.jpg",
+        "width": 607
+      },
+      "id": 889963,
+      "discountPercentage": "% 11"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Lupita mules",
+      "originalPrice": "2,750 AED",
+      "salePrice": "1,650 AED",
+      "brandName": "Amina Muaddi",
+      "image": {
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/l/u/lupitanet70-nerawh_1.jpg",
+        "height": 850,
+        "width": 607
+      },
+      "id": 871189,
+      "discountPercentage": "% 40"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Kira mini flap shoulder bag",
+      "originalPrice": "2,260 AED",
+      "salePrice": "1,582 AED",
+      "brandName": "Tory Burch",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/1/5/154831-250_1.jpg",
+        "width": 607,
+        "gender": null,
+        "height": 850
+      },
+      "id": 868448,
+      "discountPercentage": "% 30"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "ONLINE EXCLUSIVE"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "The Past Within The Present necklace",
+      "originalPrice": "2,270 AED",
+      "salePrice": "2,179 AED",
+      "brandName": "Completedworks",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/r/2/r2193-gold_1.jpg",
+        "gender": null,
+        "width": 607,
+        "height": 850
+      },
+      "id": 884720,
+      "discountPercentage": "% 4"
+    }
+  ],
+  "pagination": {
+    "totalCount": 493,
+    "page": 14,
+    "size": 20
+  }
+}

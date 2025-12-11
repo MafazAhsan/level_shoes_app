@@ -1,0 +1,392 @@
+{
+  "title": "Case Study",
+  "products": [
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Interlocking G Web sandals",
+      "originalPrice": "3,000 AED",
+      "salePrice": "2,790 AED",
+      "brandName": "Gucci",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/832447aae6x6258_1.jpg",
+        "width": 607,
+        "gender": null,
+        "height": 850
+      },
+      "id": 905465,
+      "discountPercentage": "% 7"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Bamboo thong flat sandals",
+      "originalPrice": "3,700 AED",
+      "salePrice": "2,146 AED",
+      "brandName": "Gucci",
+      "image": {
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/832417us0002718_1.jpg",
+        "height": 850,
+        "width": 607
+      },
+      "id": 905464,
+      "discountPercentage": "% 42"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Bamboo thong flat sandals",
+      "originalPrice": "3,700 AED",
+      "salePrice": "2,738 AED",
+      "brandName": "Gucci",
+      "image": {
+        "width": 607,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/832417us0001000_1.jpg",
+        "height": 850
+      },
+      "id": 905463,
+      "discountPercentage": "% 26"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Horsebit ballet flats",
+      "originalPrice": "3,700 AED",
+      "salePrice": "2,331 AED",
+      "brandName": "Gucci",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/1/814321fad8f3048_1.jpg",
+        "height": 850,
+        "width": 607,
+        "gender": null
+      },
+      "id": 905462,
+      "discountPercentage": "% 37"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Interlocking G Web sandals",
+      "originalPrice": "3,000 AED",
+      "salePrice": "2,940 AED",
+      "brandName": "Gucci",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/832447aaeyq9041_1.jpg",
+        "height": 850,
+        "gender": null
+      },
+      "id": 905461,
+      "discountPercentage": "% 2"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Total 90 SP sneakers",
+      "originalPrice": "580 AED",
+      "salePrice": "394 AED",
+      "brandName": "Nike",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/h/j/hj9351-700_1.jpg",
+        "height": 850,
+        "gender": null,
+        "width": 607
+      },
+      "id": 905392,
+      "discountPercentage": "% 32"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "GG Marmont card case wallet",
+      "originalPrice": "2,500 AED",
+      "salePrice": "1,500 AED",
+      "brandName": "Gucci",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/4/841360aae5e3551_1.jpg",
+        "height": 850,
+        "gender": null,
+        "width": 607
+      },
+      "id": 904318,
+      "discountPercentage": "% 40"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "GG silk keyring",
+      "originalPrice": "2,050 AED",
+      "salePrice": "2,009 AED",
+      "brandName": "Gucci",
+      "image": {
+        "gender": null,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/8372509aahu8042_1.jpg",
+        "width": 607
+      },
+      "id": 904317,
+      "discountPercentage": "% 2"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Horsebit platform sandals",
+      "originalPrice": "4,500 AED",
+      "salePrice": "4,500 AED",
+      "brandName": "Gucci",
+      "image": {
+        "height": 850,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/7/9/795224dkt008106_1.jpg",
+        "gender": null
+      },
+      "id": 904316
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Interlocking G espadrille sandals",
+      "originalPrice": "3,550 AED",
+      "salePrice": "2,414 AED",
+      "brandName": "Gucci",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/7/8/780589fac683037_1.jpg",
+        "height": 850,
+        "gender": null
+      },
+      "id": 904315,
+      "discountPercentage": "% 32"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Interlocking G espadrille sandals",
+      "originalPrice": "3,550 AED",
+      "salePrice": "2,307 AED",
+      "brandName": "Gucci",
+      "image": {
+        "gender": null,
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/7/8/780589fac681000_1.jpg"
+      },
+      "id": 904314,
+      "discountPercentage": "% 35"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Dionysus chain wallet",
+      "originalPrice": "7,600 AED",
+      "salePrice": "6,308 AED",
+      "brandName": "Gucci",
+      "image": {
+        "width": 607,
+        "gender": null,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/837373aaeao1000_1.jpg"
+      },
+      "id": 903849,
+      "discountPercentage": "% 17"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Dionysus super mini bag",
+      "originalPrice": "4,900 AED",
+      "salePrice": "4,753 AED",
+      "brandName": "Gucci",
+      "image": {
+        "height": 850,
+        "gender": null,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/4/7/476432aaeao2845_1.jpg"
+      },
+      "id": 903847,
+      "discountPercentage": "% 3"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Braided raffia shoulder bag",
+      "originalPrice": "5,200 AED",
+      "salePrice": "3,692 AED",
+      "brandName": "Dolce&Gabbana",
+      "image": {
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/b/b/bb7832an5488n057_1.jpg",
+        "width": 607,
+        "gender": null
+      },
+      "id": 903644,
+      "discountPercentage": "% 29"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Small Saffiano leather zipper wallet",
+      "originalPrice": "2,750 AED",
+      "salePrice": "1,457 AED",
+      "brandName": "Prada",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/1/m/1ml060qhhf03bh_1.jpg",
+        "width": 607,
+        "height": 850,
+        "gender": null
+      },
+      "id": 903623,
+      "discountPercentage": "% 47"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Dog bag charm",
+      "originalPrice": "1,650 AED",
+      "salePrice": "1,088 AED",
+      "brandName": "Gucci",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/2/821812faeun8071_1.jpg",
+        "gender": null,
+        "width": 607,
+        "height": 850
+      },
+      "id": 903466,
+      "discountPercentage": "% 34"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Coeur Hyperbole bag charm",
+      "originalPrice": "2,600 AED",
+      "salePrice": "1,664 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "height": 850,
+        "gender": null,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/p/wp0au5celbxl_1.jpg"
+      },
+      "id": 903444,
+      "discountPercentage": "% 36"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Chez Valentino Cherryfic bag charm",
+      "originalPrice": "2,350 AED",
+      "salePrice": "2,068 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/p/wp0au3mjp03y_1.jpg",
+        "height": 850,
+        "width": 607
+      },
+      "id": 903443,
+      "discountPercentage": "% 12"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Chez Valentino bag charm",
+      "originalPrice": "2,600 AED",
+      "salePrice": "2,080 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/p/wp0au4ycwy72_1.jpg",
+        "gender": null,
+        "width": 607,
+        "height": 850
+      },
+      "id": 903442,
+      "discountPercentage": "% 20"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Rockstud flat sandals",
+      "originalPrice": "3,300 AED",
+      "salePrice": "2,475 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/s/ws0c49jxhr7w_1.jpg",
+        "gender": null
+      },
+      "id": 903441,
+      "discountPercentage": "% 25"
+    }
+  ],
+  "pagination": {
+    "totalCount": 493,
+    "page": 21,
+    "size": 20
+  }
+}

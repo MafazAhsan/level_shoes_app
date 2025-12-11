@@ -1,0 +1,392 @@
+{
+  "title": "Case Study",
+  "products": [
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Ciela 45 mules",
+      "originalPrice": "3,100 AED",
+      "salePrice": "1,581 AED",
+      "brandName": "Jimmy Choo",
+      "image": {
+        "width": 607,
+        "gender": null,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/j/0/j000176702_1.jpg"
+      },
+      "id": 907061,
+      "discountPercentage": "% 49"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Amiee slingback sandals",
+      "originalPrice": "2,950 AED",
+      "salePrice": "1,711 AED",
+      "brandName": "Jimmy Choo",
+      "image": {
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/j/0/j000176615_1.jpg",
+        "height": 850,
+        "width": 607
+      },
+      "id": 907059,
+      "discountPercentage": "% 42"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Love 85 pumps",
+      "originalPrice": "2,950 AED",
+      "salePrice": "2,684 AED",
+      "brandName": "Jimmy Choo",
+      "image": {
+        "gender": null,
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/j/0/j000175973_1.jpg"
+      },
+      "id": 907058,
+      "discountPercentage": "% 9"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Elme ballet flats",
+      "originalPrice": "2,950 AED",
+      "salePrice": "2,212 AED",
+      "brandName": "Jimmy Choo",
+      "image": {
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/j/0/j000176093_1.jpg",
+        "gender": null,
+        "width": 607
+      },
+      "id": 907057,
+      "discountPercentage": "% 25"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Chara flat sandals",
+      "originalPrice": "2,700 AED",
+      "salePrice": "2,268 AED",
+      "brandName": "Jimmy Choo",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/j/0/j000176583_1.jpg",
+        "height": 850,
+        "gender": null
+      },
+      "id": 907056,
+      "discountPercentage": "% 16"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Chara 70 mules",
+      "originalPrice": "2,950 AED",
+      "salePrice": "1,799 AED",
+      "brandName": "Jimmy Choo",
+      "image": {
+        "gender": null,
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/j/0/j000176635_1.jpg"
+      },
+      "id": 907055,
+      "discountPercentage": "% 39"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Camila 65 slingback pumps",
+      "originalPrice": "3,600 AED",
+      "salePrice": "2,520 AED",
+      "brandName": "Jimmy Choo",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/j/0/j000176690_1.jpg",
+        "gender": null
+      },
+      "id": 907054,
+      "discountPercentage": "% 30"
+    },
+    {
+      "badges": [
+        {
+          "text": "PRE-LAUNCH"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Horsebit espadrille mules",
+      "originalPrice": "3,400 AED",
+      "salePrice": "2,856 AED",
+      "brandName": "Gucci",
+      "image": {
+        "height": 850,
+        "gender": null,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/832430c20009594_1.jpg"
+      },
+      "id": 906501,
+      "discountPercentage": "% 16"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "GG Marmont mini wallet",
+      "originalPrice": "2,000 AED",
+      "salePrice": "1,780 AED",
+      "brandName": "Gucci",
+      "image": {
+        "gender": null,
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/4/5/456126aae5f6259_1.jpg"
+      },
+      "id": 906319,
+      "discountPercentage": "% 11"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "GG Marmont continental wallet",
+      "originalPrice": "2,800 AED",
+      "salePrice": "2,604 AED",
+      "brandName": "Gucci",
+      "image": {
+        "height": 850,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/4/5/456117aae5f6259_1.jpg",
+        "width": 607
+      },
+      "id": 906318,
+      "discountPercentage": "% 7"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "GG Marmont cad case wallet",
+      "originalPrice": "1,750 AED",
+      "salePrice": "875 AED",
+      "brandName": "Gucci",
+      "image": {
+        "height": 850,
+        "width": 607,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/837966aae5f2843_1.jpg"
+      },
+      "id": 905617,
+      "discountPercentage": "% 50"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "GG Marmont card case wallet",
+      "originalPrice": "1,750 AED",
+      "salePrice": "1,032 AED",
+      "brandName": "Gucci",
+      "image": {
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/837966aae5e3551_1.jpg",
+        "width": 607,
+        "gender": null
+      },
+      "id": 905616,
+      "discountPercentage": "% 41"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "GG Marmont belt",
+      "originalPrice": "2,150 AED",
+      "salePrice": "1,784 AED",
+      "brandName": "Gucci",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/6/2/6258390aaa52718_1.jpg",
+        "height": 850,
+        "width": 607,
+        "gender": null
+      },
+      "id": 905615,
+      "discountPercentage": "% 17"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "G75 sneakers",
+      "originalPrice": "3,700 AED",
+      "salePrice": "1,998 AED",
+      "brandName": "Gucci",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/831918aaeyj9141_1.jpg",
+        "height": 850,
+        "gender": null
+      },
+      "id": 905614,
+      "discountPercentage": "% 46"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "GG Marmont card case",
+      "originalPrice": "1,750 AED",
+      "salePrice": "1,750 AED",
+      "brandName": "Gucci",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/837966aae5f6259_1.jpg",
+        "height": 850,
+        "gender": null
+      },
+      "id": 905471
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Dionysus medium bag",
+      "originalPrice": "7,600 AED",
+      "salePrice": "7,372 AED",
+      "brandName": "Gucci",
+      "image": {
+        "width": 607,
+        "gender": null,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/837373aaeao2845_1.jpg"
+      },
+      "id": 905470,
+      "discountPercentage": "% 3"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "GG Marmont leather mini chain bag",
+      "originalPrice": "4,500 AED",
+      "salePrice": "3,915 AED",
+      "brandName": "Gucci",
+      "image": {
+        "width": 607,
+        "gender": null,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/4/9/497985aae5f6259_1.jpg"
+      },
+      "id": 905469,
+      "discountPercentage": "% 13"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "GG Marmont leather mini chain bag",
+      "originalPrice": "4,500 AED",
+      "salePrice": "3,420 AED",
+      "brandName": "Gucci",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/4/9/497985aae5f2843_1.jpg",
+        "gender": null,
+        "width": 607,
+        "height": 850
+      },
+      "id": 905468,
+      "discountPercentage": "% 24"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "GG Marmont belt",
+      "originalPrice": "1,950 AED",
+      "salePrice": "1,482 AED",
+      "brandName": "Gucci",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/4/0/4094170aaa52718_1.jpg",
+        "height": 850,
+        "width": 607,
+        "gender": null
+      },
+      "id": 905467,
+      "discountPercentage": "% 24"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "GG Marmont belt",
+      "originalPrice": "1,950 AED",
+      "salePrice": "1,209 AED",
+      "brandName": "Gucci",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/4/0/409417fadg28417_1.jpg",
+        "gender": null,
+        "width": 607,
+        "height": 850
+      },
+      "id": 905466,
+      "discountPercentage": "% 38"
+    }
+  ],
+  "pagination": {
+    "totalCount": 493,
+    "page": 20,
+    "size": 20
+  }
+}

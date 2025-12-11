@@ -1,0 +1,417 @@
+{
+  "title": "Case Study",
+  "products": [
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Zip-top pouch",
+      "originalPrice": "2,000 AED",
+      "salePrice": "1,080 AED",
+      "brandName": "Jimmy Choo",
+      "image": {
+        "gender": null,
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/j/0/j000174580_1.jpg"
+      },
+      "id": 883325,
+      "discountPercentage": "% 46"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Belle Vivier slingback pumps",
+      "originalPrice": "3,850 AED",
+      "salePrice": "2,810 AED",
+      "brandName": "Roger Vivier",
+      "image": {
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/r/v/rvw00625601d1p-3l47_1.jpg",
+        "width": 607,
+        "gender": null
+      },
+      "id": 899311,
+      "discountPercentage": "% 27"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "GLOBAL EXCLUSIVE"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Perla flat sandals",
+      "originalPrice": "2,750 AED",
+      "salePrice": "1,897 AED",
+      "brandName": "Malone Souliers",
+      "image": {
+        "gender": null,
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/p/e/perlaflat85-ogogwt_1.jpg"
+      },
+      "id": 898714,
+      "discountPercentage": "% 31"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Softbit large shoulder bag",
+      "originalPrice": "13,050 AED",
+      "salePrice": "10,962 AED",
+      "brandName": "Gucci",
+      "image": {
+        "gender": null,
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/837466aaeao3332_1.jpg"
+      },
+      "id": 893425,
+      "discountPercentage": "% 16"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Hourglass top handle bag",
+      "originalPrice": "6,200 AED",
+      "salePrice": "3,658 AED",
+      "brandName": "Balenciaga",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/8340402abwd2758_1.jpg"
+      },
+      "id": 900403,
+      "discountPercentage": "% 41"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Chambeliboat Donna shoes",
+      "originalPrice": "3,400 AED",
+      "salePrice": "2,992 AED",
+      "brandName": "Christian Louboutin",
+      "image": {
+        "gender": null,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/1/2/1250842f486_1.jpg",
+        "height": 850
+      },
+      "id": 900458,
+      "discountPercentage": "% 12"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Belle Vivier slingback ballerinas",
+      "originalPrice": "4,650 AED",
+      "salePrice": "3,208 AED",
+      "brandName": "Roger Vivier",
+      "image": {
+        "gender": null,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/r/v/rvw00742480ufh-1j19_1.jpg",
+        "height": 850
+      },
+      "id": 899314,
+      "discountPercentage": "% 31"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "3.5 raffia shoulder bag",
+      "originalPrice": "7,400 AED",
+      "salePrice": "4,144 AED",
+      "brandName": "Dolce&Gabbana",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/b/b/bb7836ac7058w047_1.jpg",
+        "gender": null
+      },
+      "id": 899799,
+      "discountPercentage": "% 44"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Braided raffia shoulder bag",
+      "originalPrice": "5,200 AED",
+      "salePrice": "2,860 AED",
+      "brandName": "Dolce&Gabbana",
+      "image": {
+        "height": 850,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/b/b/bb7832an5488z149_1.jpg",
+        "width": 607
+      },
+      "id": 899353,
+      "discountPercentage": "% 45"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Viv' Rangers loafers",
+      "originalPrice": "5,170 AED",
+      "salePrice": "4,136 AED",
+      "brandName": "Roger Vivier",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/r/v/rvw54842490uey-1v43_1.jpg",
+        "height": 850,
+        "width": 607,
+        "gender": null
+      },
+      "id": 899411,
+      "discountPercentage": "% 20"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Athena Mary Jane espadrilles",
+      "originalPrice": "480 AED",
+      "salePrice": "350 AED",
+      "brandName": "Luna",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/a/t/athena-470_1.jpg",
+        "height": 850,
+        "width": 607,
+        "gender": null
+      },
+      "id": 904152,
+      "discountPercentage": "% 27"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Bamboo triple jump small tote bag",
+      "originalPrice": "1,570 AED",
+      "salePrice": "1,271 AED",
+      "brandName": "Dragon Diffusion",
+      "image": {
+        "gender": null,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/8/8811-pearl_1.jpg",
+        "width": 607
+      },
+      "id": 895710,
+      "discountPercentage": "% 19"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Bracelet Paravent small crochet tote bag",
+      "originalPrice": "6,500 AED",
+      "salePrice": "5,980 AED",
+      "brandName": "Chloé",
+      "image": {
+        "height": 850,
+        "gender": null,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/ch25us622p23-22j_1.jpg"
+      },
+      "id": 899822,
+      "discountPercentage": "% 8"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Skyscraper sandals",
+      "originalPrice": "1,540 AED",
+      "salePrice": "1,185 AED",
+      "brandName": "Hogan",
+      "image": {
+        "width": 607,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/h/x/hxw6800fo10le9-b013_1.jpg",
+        "height": 850
+      },
+      "id": 899781,
+      "discountPercentage": "% 23"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Condora 85 sandals",
+      "originalPrice": "3,600 AED",
+      "salePrice": "2,448 AED",
+      "brandName": "Christian Louboutin",
+      "image": {
+        "width": 607,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/1/2/1250975o383_1.jpg",
+        "height": 850
+      },
+      "id": 879233,
+      "discountPercentage": "% 32"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Re-Edition 2005 Re-Nylon and Saffiano mini bag",
+      "originalPrice": "5,100 AED",
+      "salePrice": "2,907 AED",
+      "brandName": "Prada",
+      "image": {
+        "height": 850,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/1/n/1n204mr064f0ijx_1.jpg",
+        "width": 607
+      },
+      "id": 890575,
+      "discountPercentage": "% 43"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Summer Banana hobo bag",
+      "originalPrice": "8,000 AED",
+      "salePrice": "4,160 AED",
+      "brandName": "Chloé",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/ch25us902p08-26m_1.jpg",
+        "height": 850,
+        "gender": null
+      },
+      "id": 898741,
+      "discountPercentage": "% 48"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Rowan sandals",
+      "originalPrice": "540 AED",
+      "salePrice": "291 AED",
+      "brandName": "Sam Edelman",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/j/0/j0243m2-900_1.jpg",
+        "width": 607,
+        "height": 850,
+        "gender": null
+      },
+      "id": 886859,
+      "discountPercentage": "% 46"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Riva mules",
+      "originalPrice": "3,950 AED",
+      "salePrice": "3,871 AED",
+      "brandName": "Bottega Veneta",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/2/827612v3h902240_1.jpg",
+        "gender": null,
+        "height": 850
+      },
+      "id": 899812,
+      "discountPercentage": "% 2"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Softbit large shoulder bag",
+      "originalPrice": "13,050 AED",
+      "salePrice": "7,047 AED",
+      "brandName": "Gucci",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/837466aaeao6207_1.jpg",
+        "width": 607,
+        "gender": null,
+        "height": 850
+      },
+      "id": 893426,
+      "discountPercentage": "% 46"
+    }
+  ],
+  "pagination": {
+    "totalCount": 493,
+    "page": 8,
+    "size": 20
+  }
+}

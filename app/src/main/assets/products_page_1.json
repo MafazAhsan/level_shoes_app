@@ -1,0 +1,420 @@
+{
+  "title": "Case Study",
+  "products": [
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Fairy sandals",
+      "originalPrice": "6,880 AED",
+      "salePrice": "6,467 AED",
+      "brandName": "René Caovilla",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/1/c12493-080-r0013407_1.jpg",
+        "height": 850,
+        "width": 607,
+        "gender": null
+      },
+      "id": 904126,
+      "discountPercentage": "% 6"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Wander matelassé small hobo bag",
+      "originalPrice": "10,500 AED",
+      "salePrice": "5,565 AED",
+      "brandName": "Miu Miu",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/5/b/5bc125ooyan88f0236v_1.jpg",
+        "width": 607,
+        "gender": null,
+        "height": 850
+      },
+      "id": 903636,
+      "discountPercentage": "% 47"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Blondie medium top handle bag",
+      "originalPrice": "13,500 AED",
+      "salePrice": "9,585 AED",
+      "brandName": "Gucci",
+      "image": {
+        "height": 850,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/1/815714aaec24928_1.jpg",
+        "width": 607
+      },
+      "id": 907099,
+      "discountPercentage": "% 29"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Ixia 80 pumps",
+      "originalPrice": "3,400 AED",
+      "salePrice": "2,108 AED",
+      "brandName": "Jimmy Choo",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/j/0/j000177767_1.jpg"
+      },
+      "id": 907060,
+      "discountPercentage": "% 38"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "VLogo Signature Cherryfic mini shoulder bag",
+      "originalPrice": "4,500 AED",
+      "salePrice": "2,250 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/p/wp0ak8cjrr9f_1.jpg",
+        "gender": null,
+        "height": 850,
+        "width": 607
+      },
+      "id": 902581,
+      "discountPercentage": "% 50"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Small Skull bag",
+      "originalPrice": "3,780 AED",
+      "salePrice": "3,666 AED",
+      "brandName": "McQueen",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/6/1/6130881hb0i4900_1.jpg",
+        "width": 607,
+        "gender": null,
+        "height": 850
+      },
+      "id": 902628,
+      "discountPercentage": "% 3"
+    },
+    {
+      "badges": [
+        {
+          "text": "PRE-LAUNCH"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Horsebit espadrille mules",
+      "originalPrice": "3,400 AED",
+      "salePrice": "3,196 AED",
+      "brandName": "Gucci",
+      "image": {
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/832430c20004928_1.jpg",
+        "gender": null,
+        "width": 607
+      },
+      "id": 906502,
+      "discountPercentage": "% 6"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Dustin suede sneakers",
+      "originalPrice": "1,540 AED",
+      "salePrice": "1,078 AED",
+      "brandName": "Dries Van Noten",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/s/ws251-1159-900_1.jpg",
+        "height": 850,
+        "width": 607,
+        "gender": null
+      },
+      "id": 906439,
+      "discountPercentage": "% 30"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Prada Symbole sunglasses",
+      "originalPrice": "1,900 AED",
+      "salePrice": "1,672 AED",
+      "brandName": "Prada",
+      "image": {
+        "gender": null,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/s/p/sprb16050e16kfe08zc_1.jpg",
+        "width": 607
+      },
+      "id": 907122,
+      "discountPercentage": "% 12"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "PRE-LAUNCH"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Belle Vivier slingback pumps",
+      "originalPrice": "4,020 AED",
+      "salePrice": "3,055 AED",
+      "brandName": "Roger Vivier",
+      "image": {
+        "gender": null,
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/r/v/rvw00641670j9u-99d8_1.jpg"
+      },
+      "id": 899319,
+      "discountPercentage": "% 24"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Paloma clutch",
+      "originalPrice": "6,300 AED",
+      "salePrice": "6,237 AED",
+      "brandName": "Christian Louboutin",
+      "image": {
+        "height": 850,
+        "gender": null,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/1/1/1175018bl1u_1.jpg"
+      },
+      "id": 819258,
+      "discountPercentage": "% 1"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Le Grand Bambino bag",
+      "originalPrice": "4,400 AED",
+      "salePrice": "2,420 AED",
+      "brandName": "Jacquemus",
+      "image": {
+        "height": 850,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/2/4/243ba406-3128-990_1.jpg",
+        "gender": null
+      },
+      "id": 888768,
+      "discountPercentage": "% 45"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Crochet slide sandals",
+      "originalPrice": "3,900 AED",
+      "salePrice": "2,808 AED",
+      "brandName": "Prada",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/1/x/1xx7580102acsf0002f_1.jpg",
+        "width": 607,
+        "height": 850,
+        "gender": null
+      },
+      "id": 903404,
+      "discountPercentage": "% 28"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Athena Mary Jane espadrilles",
+      "originalPrice": "480 AED",
+      "salePrice": "268 AED",
+      "brandName": "Luna",
+      "image": {
+        "height": 850,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/a/t/athena-7223_1.jpg",
+        "width": 607
+      },
+      "id": 904150,
+      "discountPercentage": "% 44"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Logo travel pouch",
+      "originalPrice": "2,050 AED",
+      "salePrice": "1,168 AED",
+      "brandName": "Givenchy",
+      "image": {
+        "height": 850,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/b/b/bb60ksb1tx510_1.jpg",
+        "gender": null
+      },
+      "id": 903628,
+      "discountPercentage": "% 43"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Rectangular sunglasses",
+      "originalPrice": "940 AED",
+      "salePrice": "535 AED",
+      "brandName": "Tory Burch",
+      "image": {
+        "height": 850,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/0/t/0ty7169u-1973t5_1.jpg",
+        "gender": null
+      },
+      "id": 903485,
+      "discountPercentage": "% 43"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "TB490 Crochet sneakers",
+      "originalPrice": "700 AED",
+      "salePrice": "385 AED",
+      "brandName": "ALOHAS",
+      "image": {
+        "gender": null,
+        "height": 850,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/s/1/s100823-03_1.jpg"
+      },
+      "id": 904142,
+      "discountPercentage": "% 45"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Andiamo clutch",
+      "originalPrice": "12,400 AED",
+      "salePrice": "10,416 AED",
+      "brandName": "Bottega Veneta",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/7/4/741511v4p128922_1.jpg"
+      },
+      "id": 903828,
+      "discountPercentage": "% 16"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Slingback pumps",
+      "originalPrice": "3,490 AED",
+      "salePrice": "1,849 AED",
+      "brandName": "Dries Van Noten",
+      "image": {
+        "gender": null,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/s/ws251-1621-900_1.jpg",
+        "width": 607
+      },
+      "id": 906434,
+      "discountPercentage": "% 47"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "GG Marmont 2.0 shoulder bag",
+      "originalPrice": "11,300 AED",
+      "salePrice": "9,153 AED",
+      "brandName": "Gucci",
+      "image": {
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/837267aae381000_1.jpg",
+        "gender": null,
+        "width": 607
+      },
+      "id": 907100,
+      "discountPercentage": "% 19"
+    }
+  ],
+  "pagination": {
+    "totalCount": 493,
+    "page": 1,
+    "size": 20
+  }
+}

@@ -1,0 +1,420 @@
+{
+  "title": "Case Study",
+  "products": [
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Chez Valentino Cherryfic earrings",
+      "originalPrice": "2,350 AED",
+      "salePrice": "1,339 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "gender": null,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/j/wj0z80mjp03y_1.jpg",
+        "width": 607
+      },
+      "id": 886249,
+      "discountPercentage": "% 43"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Horsebit 1955 Soft small top handle bag",
+      "originalPrice": "13,500 AED",
+      "salePrice": "12,690 AED",
+      "brandName": "Gucci",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/1/815206aaefh1000_1.jpg",
+        "height": 850,
+        "gender": null
+      },
+      "id": 842469,
+      "discountPercentage": "% 6"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Double G slide sandals",
+      "originalPrice": "3,150 AED",
+      "salePrice": "1,953 AED",
+      "brandName": "Gucci",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/1/816330aaea21000_1.jpg",
+        "gender": null,
+        "height": 850,
+        "width": 607
+      },
+      "id": 889883,
+      "discountPercentage": "% 38"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Christy 110 wedge mules",
+      "originalPrice": "6,000 AED",
+      "salePrice": "4,620 AED",
+      "brandName": "Gucci",
+      "image": {
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/2/828028clg003706_1.jpg",
+        "width": 607,
+        "gender": null
+      },
+      "id": 896454,
+      "discountPercentage": "% 23"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Le 37 mini bucket bag",
+      "originalPrice": "8,550 AED",
+      "salePrice": "8,379 AED",
+      "brandName": "Saint Laurent",
+      "image": {
+        "width": 607,
+        "gender": null,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/7/6/7658702r20w3798_1.jpg"
+      },
+      "id": 894573,
+      "discountPercentage": "% 2"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "ONLINE EXCLUSIVE"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Borealis tote bag",
+      "originalPrice": "330 AED",
+      "salePrice": "313 AED",
+      "brandName": "The North Face",
+      "image": {
+        "gender": null,
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/n/f/nf0a52sv-4hf_1.jpg"
+      },
+      "id": 867888,
+      "discountPercentage": "% 5"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Cloudvista 2 sneakers",
+      "originalPrice": "780 AED",
+      "salePrice": "741 AED",
+      "brandName": "On",
+      "image": {
+        "gender": null,
+        "height": 850,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/3/w/3we30131043-black_1.jpg"
+      },
+      "id": 896789,
+      "discountPercentage": "% 5"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Satin ballet flats",
+      "originalPrice": "3,100 AED",
+      "salePrice": "2,232 AED",
+      "brandName": "Dolce&Gabbana",
+      "image": {
+        "height": 850,
+        "gender": null,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/b/cb0258ad1608s904_1.jpg"
+      },
+      "id": 890623,
+      "discountPercentage": "% 28"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Paloma clutch",
+      "originalPrice": "7,100 AED",
+      "salePrice": "6,035 AED",
+      "brandName": "Christian Louboutin",
+      "image": {
+        "gender": null,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/1/2/1255213p891_1.jpg",
+        "height": 850
+      },
+      "id": 886481,
+      "discountPercentage": "% 15"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Iris bucket bag",
+      "originalPrice": "1,540 AED",
+      "salePrice": "1,401 AED",
+      "brandName": "Studio Amelia",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/b/5/b579cfc-por_1.jpg",
+        "height": 850,
+        "gender": null
+      },
+      "id": 889862,
+      "discountPercentage": "% 9"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Signoria slingback pumps",
+      "originalPrice": "4,600 AED",
+      "salePrice": "2,668 AED",
+      "brandName": "Gucci",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/1/816636fad8z6207_1.jpg",
+        "gender": null
+      },
+      "id": 887491,
+      "discountPercentage": "% 42"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "'GUCCI' denim espadrilles",
+      "originalPrice": "3,250 AED",
+      "salePrice": "3,022 AED",
+      "brandName": "Gucci",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/1/817749faeib4643_1.jpg",
+        "gender": null,
+        "height": 850
+      },
+      "id": 896452,
+      "discountPercentage": "% 7"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Côte d'Azur book clutch",
+      "originalPrice": "5,340 AED",
+      "salePrice": "3,364 AED",
+      "brandName": "Olympia Le Tan",
+      "image": {
+        "width": 607,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/j/e/jehanebcli59pt-hrtnsa_1.jpg",
+        "height": 850
+      },
+      "id": 897650,
+      "discountPercentage": "% 37"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Calm sandals",
+      "originalPrice": "400 AED",
+      "salePrice": "308 AED",
+      "brandName": "Nike",
+      "image": {
+        "gender": null,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/f/j/fj6043-001_1.jpg",
+        "height": 850
+      },
+      "id": 894516,
+      "discountPercentage": "% 23"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "ONLINE EXCLUSIVE"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Never Stop crossbody bag",
+      "originalPrice": "280 AED",
+      "salePrice": "140 AED",
+      "brandName": "The North Face",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/n/f/nf0a81ds-4h0_1.jpg",
+        "height": 850,
+        "gender": null,
+        "width": 607
+      },
+      "id": 894553,
+      "discountPercentage": "% 50"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Large to go tote bag",
+      "originalPrice": "8,050 AED",
+      "salePrice": "7,486 AED",
+      "brandName": "The Row",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/1/w1768-l81-bas_1.jpg",
+        "gender": null
+      },
+      "id": 886878,
+      "discountPercentage": "% 7"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "x Disney Mickey slingback pumps",
+      "originalPrice": "4,120 AED",
+      "salePrice": "2,389 AED",
+      "brandName": "Coperni",
+      "image": {
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/d/s/dsh77f6041-blk_1.jpg",
+        "width": 607,
+        "gender": null
+      },
+      "id": 890581,
+      "discountPercentage": "% 42"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Interlocking G slide sandals",
+      "originalPrice": "2,900 AED",
+      "salePrice": "2,349 AED",
+      "brandName": "Gucci",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/835723faea08543_1.jpg",
+        "gender": null,
+        "height": 850,
+        "width": 607
+      },
+      "id": 892127,
+      "discountPercentage": "% 19"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Hourglass top handle bag",
+      "originalPrice": "6,200 AED",
+      "salePrice": "3,224 AED",
+      "brandName": "Balenciaga",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/8340402abwd1000_1.jpg",
+        "gender": null,
+        "height": 850
+      },
+      "id": 892123,
+      "discountPercentage": "% 48"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Le Cambon 35 bag",
+      "originalPrice": "2,840 AED",
+      "salePrice": "1,902 AED",
+      "brandName": "Manu Atelier",
+      "image": {
+        "gender": null,
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/2/0/2025195-merlot_1.jpg"
+      },
+      "id": 886165,
+      "discountPercentage": "% 33"
+    }
+  ],
+  "pagination": {
+    "totalCount": 493,
+    "page": 15,
+    "size": 20
+  }
+}

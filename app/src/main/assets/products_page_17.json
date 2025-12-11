@@ -1,0 +1,407 @@
+{
+  "title": "Case Study",
+  "products": [
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Le Petit Turismo bag",
+      "originalPrice": "4,100 AED",
+      "salePrice": "2,091 AED",
+      "brandName": "Jacquemus",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/2/5/251ba416-3216-990_1.jpg",
+        "height": 850,
+        "gender": null,
+        "width": 607
+      },
+      "id": 883099,
+      "discountPercentage": "% 49"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Le Bambola Moyen bag",
+      "originalPrice": "5,300 AED",
+      "salePrice": "3,339 AED",
+      "brandName": "Jacquemus",
+      "image": {
+        "height": 850,
+        "width": 607,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/2/5/251ba412-3000-990_1.jpg"
+      },
+      "id": 883098,
+      "discountPercentage": "% 37"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Palazzo Signoria mules",
+      "originalPrice": "750 AED",
+      "salePrice": "517 AED",
+      "brandName": "RAMLA",
+      "image": {
+        "gender": null,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/p/a/palazzosignoria-black_1.jpg",
+        "width": 607
+      },
+      "id": 883115,
+      "discountPercentage": "% 31"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "La Petite Pochette Rond Carré clutch",
+      "originalPrice": "3,950 AED",
+      "salePrice": "3,239 AED",
+      "brandName": "Jacquemus",
+      "image": {
+        "height": 850,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/2/4/241ba392-3238-470_1.jpg",
+        "width": 607
+      },
+      "id": 854359,
+      "discountPercentage": "% 18"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Platform sandals",
+      "originalPrice": "2,670 AED",
+      "salePrice": "2,109 AED",
+      "brandName": "Dries Van Noten",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/s/ws251-1544-h20-40-351_1.jpg",
+        "gender": null,
+        "width": 607,
+        "height": 850
+      },
+      "id": 906436,
+      "discountPercentage": "% 21"
+    },
+    {
+      "badges": [
+        {
+          "text": "PRE-LAUNCH"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Horsebit espadrille mules",
+      "originalPrice": "3,400 AED",
+      "salePrice": "2,482 AED",
+      "brandName": "Gucci",
+      "image": {
+        "height": 850,
+        "gender": null,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/832430c20006210_1.jpg"
+      },
+      "id": 906503,
+      "discountPercentage": "% 27"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "GG Marmont medium shoulder bag",
+      "originalPrice": "11,300 AED",
+      "salePrice": "10,735 AED",
+      "brandName": "Gucci",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/837267aae382718_1.jpg",
+        "gender": null,
+        "height": 850
+      },
+      "id": 908318,
+      "discountPercentage": "% 5"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Woven medium tote bag",
+      "originalPrice": "8,550 AED",
+      "salePrice": "4,275 AED",
+      "brandName": "Gucci",
+      "image": {
+        "height": 850,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/834971faetr8550_1.jpg",
+        "width": 607
+      },
+      "id": 908317,
+      "discountPercentage": "% 50"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Woven mini bucket bag",
+      "originalPrice": "8,100 AED",
+      "salePrice": "7,532 AED",
+      "brandName": "Gucci",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/834935faeqb8447_1.jpg",
+        "gender": null
+      },
+      "id": 908316,
+      "discountPercentage": "% 7"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "GG Marmont woven medium shoulder bag",
+      "originalPrice": "11,300 AED",
+      "salePrice": "8,588 AED",
+      "brandName": "Gucci",
+      "image": {
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/4/4/443497faeqg9769_1.jpg",
+        "gender": null,
+        "width": 607
+      },
+      "id": 908315,
+      "discountPercentage": "% 24"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Dog bag charm",
+      "originalPrice": "1,650 AED",
+      "salePrice": "1,402 AED",
+      "brandName": "Gucci",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/2/821812faeun8070_1.jpg",
+        "gender": null
+      },
+      "id": 908314,
+      "discountPercentage": "% 15"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "GG Marmont small shoulder bag",
+      "originalPrice": "8,100 AED",
+      "salePrice": "6,156 AED",
+      "brandName": "Gucci",
+      "image": {
+        "height": 850,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/7/5/751526aaet82718_1.jpg",
+        "gender": null
+      },
+      "id": 908313,
+      "discountPercentage": "% 24"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Coeur Royal necklace",
+      "originalPrice": "3,550 AED",
+      "salePrice": "2,946 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/j/wj0ar7vtirg5_1.jpg",
+        "height": 850,
+        "gender": null
+      },
+      "id": 908305,
+      "discountPercentage": "% 17"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Ovalette earrings",
+      "originalPrice": "1,450 AED",
+      "salePrice": "725 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "gender": null,
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/j/wj0ai4ycw9mn_1.jpg"
+      },
+      "id": 908303,
+      "discountPercentage": "% 50"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Coeur Royal bag charm",
+      "originalPrice": "2,150 AED",
+      "salePrice": "1,720 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "width": 607,
+        "gender": null,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/p/wp0au2mjp03y_1.jpg"
+      },
+      "id": 908302,
+      "discountPercentage": "% 20"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "9to5 belt bag",
+      "originalPrice": "8,500 AED",
+      "salePrice": "6,035 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/b/wb0s07cjprek_1.jpg",
+        "width": 607,
+        "height": 850
+      },
+      "id": 908300,
+      "discountPercentage": "% 29"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Bowow sandals",
+      "originalPrice": "4,500 AED",
+      "salePrice": "2,835 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/s/ws0ma6kdrs13_1.jpg",
+        "gender": null,
+        "height": 850
+      },
+      "id": 908299,
+      "discountPercentage": "% 37"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "VLogo Signature buckle belt",
+      "originalPrice": "2,250 AED",
+      "salePrice": "2,092 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/t/wt0sq9qbh0no_1.jpg",
+        "gender": null,
+        "width": 607,
+        "height": 850
+      },
+      "id": 908296,
+      "discountPercentage": "% 7"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Quiltie 67 mini shoulder bag",
+      "originalPrice": "6,650 AED",
+      "salePrice": "6,650 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "gender": null,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/p/wp0as3micren_1.jpg",
+        "width": 607
+      },
+      "id": 908295
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Micro Bon Bon bag",
+      "originalPrice": "5,900 AED",
+      "salePrice": "3,952 AED",
+      "brandName": "Jimmy Choo",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/j/0/j000178845_1.jpg",
+        "gender": null,
+        "width": 607,
+        "height": 850
+      },
+      "id": 908291,
+      "discountPercentage": "% 33"
+    }
+  ],
+  "pagination": {
+    "totalCount": 493,
+    "page": 17,
+    "size": 20
+  }
+}

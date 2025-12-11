@@ -1,0 +1,389 @@
+{
+  "title": "Case Study",
+  "products": [
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Kick sneakers",
+      "originalPrice": "2,950 AED",
+      "salePrice": "1,829 AED",
+      "brandName": "Chloé",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/chc25u07isl-6h1_1.jpg"
+      },
+      "id": 899830,
+      "discountPercentage": "% 38"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Kick sneakers",
+      "originalPrice": "2,950 AED",
+      "salePrice": "1,711 AED",
+      "brandName": "Chloé",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/chc25u07isl-224_1.jpg",
+        "height": 850,
+        "width": 607,
+        "gender": null
+      },
+      "id": 899829,
+      "discountPercentage": "% 42"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Alphabet purse",
+      "originalPrice": "1,600 AED",
+      "salePrice": "1,296 AED",
+      "brandName": "Chloé",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/chc25sp535o16-527_1.jpg"
+      },
+      "id": 899828,
+      "discountPercentage": "% 19"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Aly sunglasses",
+      "originalPrice": "1,975 AED",
+      "salePrice": "1,678 AED",
+      "brandName": "Chloé",
+      "image": {
+        "gender": null,
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/chc25sek0286-881_1.jpg"
+      },
+      "id": 899827,
+      "discountPercentage": "% 15"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Kick sneakers",
+      "originalPrice": "2,800 AED",
+      "salePrice": "2,268 AED",
+      "brandName": "Chloé",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/chc25s07ipl-6j6_1.jpg",
+        "gender": null,
+        "height": 850
+      },
+      "id": 899824,
+      "discountPercentage": "% 19"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Marcie loafers",
+      "originalPrice": "3,850 AED",
+      "salePrice": "2,156 AED",
+      "brandName": "Chloé",
+      "image": {
+        "width": 607,
+        "gender": null,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/chc24a04dmz-001_1.jpg"
+      },
+      "id": 899823,
+      "discountPercentage": "% 44"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Woody medium jelly tote bag",
+      "originalPrice": "5,300 AED",
+      "salePrice": "3,127 AED",
+      "brandName": "Chloé",
+      "image": {
+        "width": 607,
+        "gender": null,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/ch25us383p70-26y_1.jpg"
+      },
+      "id": 899820,
+      "discountPercentage": "% 41"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Miniatures bag charm",
+      "originalPrice": "1,690 AED",
+      "salePrice": "1,690 AED",
+      "brandName": "Chloé",
+      "image": {
+        "gender": null,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/ch25uk161p67-9da_1.jpg",
+        "width": 607
+      },
+      "id": 899819
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Woody small tote bag",
+      "originalPrice": "5,100 AED",
+      "salePrice": "4,488 AED",
+      "brandName": "Chloé",
+      "image": {
+        "gender": null,
+        "height": 850,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/chc23as397l17-23f_1.jpg"
+      },
+      "id": 899447,
+      "discountPercentage": "% 12"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "The Chloé Shells bracelet",
+      "originalPrice": "2,100 AED",
+      "salePrice": "1,806 AED",
+      "brandName": "Chloé",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/chc25ufb83syp-9dc_1.jpg",
+        "gender": null
+      },
+      "id": 899368,
+      "discountPercentage": "% 14"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Woody medium tote bag",
+      "originalPrice": "5,300 AED",
+      "salePrice": "4,770 AED",
+      "brandName": "Chloé",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/chc23as383l17-23f_1.jpg",
+        "gender": null
+      },
+      "id": 898804,
+      "discountPercentage": "% 10"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "The Chloé Sunset bucket hat",
+      "originalPrice": "3,250 AED",
+      "salePrice": "2,762 AED",
+      "brandName": "Chloé",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/chc25ud023crb-2ya_1.jpg"
+      },
+      "id": 898743,
+      "discountPercentage": "% 15"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Summer Banana hobo bag",
+      "originalPrice": "8,000 AED",
+      "salePrice": "4,880 AED",
+      "brandName": "Chloé",
+      "image": {
+        "gender": null,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/ch25us902p08-41i_1.jpg",
+        "width": 607
+      },
+      "id": 898742,
+      "discountPercentage": "% 39"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Summer Banana hobo bag",
+      "originalPrice": "8,000 AED",
+      "salePrice": "4,960 AED",
+      "brandName": "Chloé",
+      "image": {
+        "width": 607,
+        "gender": null,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/ch25us902p08-24m_1.jpg"
+      },
+      "id": 898740,
+      "discountPercentage": "% 38"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Summer Banana hobo bag",
+      "originalPrice": "8,000 AED",
+      "salePrice": "6,400 AED",
+      "brandName": "Chloé",
+      "image": {
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/ch25us902p08-001_1.jpg",
+        "height": 850,
+        "width": 607
+      },
+      "id": 898739,
+      "discountPercentage": "% 20"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Summer Banana tote bag",
+      "originalPrice": "4,700 AED",
+      "salePrice": "4,606 AED",
+      "brandName": "Chloé",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/ch25us901p08-6p1_1.jpg",
+        "gender": null,
+        "height": 850
+      },
+      "id": 898738,
+      "discountPercentage": "% 2"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Summer Banana tote bag",
+      "originalPrice": "4,700 AED",
+      "salePrice": "3,760 AED",
+      "brandName": "Chloé",
+      "image": {
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/ch25us901p08-38m_1.jpg",
+        "width": 607,
+        "gender": null
+      },
+      "id": 898737,
+      "discountPercentage": "% 20"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Summer Banana tote bag",
+      "originalPrice": "4,700 AED",
+      "salePrice": "3,807 AED",
+      "brandName": "Chloé",
+      "image": {
+        "gender": null,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/ch25us901p08-26m_1.jpg",
+        "width": 607
+      },
+      "id": 898736,
+      "discountPercentage": "% 19"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Summer Banana tote bag",
+      "originalPrice": "4,700 AED",
+      "salePrice": "3,431 AED",
+      "brandName": "Chloé",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/ch25us901p08-24m_1.jpg",
+        "width": 607,
+        "height": 850,
+        "gender": null
+      },
+      "id": 898735,
+      "discountPercentage": "% 27"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Summer Banana tote bag",
+      "originalPrice": "4,700 AED",
+      "salePrice": "4,559 AED",
+      "brandName": "Chloé",
+      "image": {
+        "height": 850,
+        "gender": null,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/ch25us901p08-001_1.jpg"
+      },
+      "id": 898734,
+      "discountPercentage": "% 3"
+    }
+  ],
+  "pagination": {
+    "totalCount": 493,
+    "page": 24,
+    "size": 20
+  }
+}

@@ -1,0 +1,428 @@
+{
+  "title": "Case Study",
+  "products": [
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Perla 70 mules",
+      "originalPrice": "2,870 AED",
+      "salePrice": "2,755 AED",
+      "brandName": "Malone Souliers",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/p/e/perla70-102-crmcrm_1.jpg",
+        "gender": null,
+        "height": 850
+      },
+      "id": 899323,
+      "discountPercentage": "% 4"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Grained leather bucket bag",
+      "originalPrice": "3,950 AED",
+      "salePrice": "2,488 AED",
+      "brandName": "TOTEME",
+      "image": {
+        "height": 850,
+        "width": 607,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/2/3/233-9111-613-106_1.jpg"
+      },
+      "id": 895639,
+      "discountPercentage": "% 37"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Small Lauren 1980 clutch",
+      "originalPrice": "14,150 AED",
+      "salePrice": "10,471 AED",
+      "brandName": "Bottega Veneta",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/0/804038v4p616817_1.jpg",
+        "width": 607,
+        "height": 850,
+        "gender": null
+      },
+      "id": 899810,
+      "discountPercentage": "% 26"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Ribbon ballet flats",
+      "originalPrice": "3,720 AED",
+      "salePrice": "3,720 AED",
+      "brandName": "Ferragamo",
+      "image": {
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/0/1/01k219-782675_1.jpg",
+        "gender": null,
+        "width": 607
+      },
+      "id": 898689
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Embroidered ballet flats",
+      "originalPrice": "3,050 AED",
+      "salePrice": "1,891 AED",
+      "brandName": "Dries Van Noten",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/s/ws251-1617-300_1.jpg",
+        "height": 850,
+        "gender": null
+      },
+      "id": 906437,
+      "discountPercentage": "% 38"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Phoenix 1.0 bag",
+      "originalPrice": "3,130 AED",
+      "salePrice": "2,817 AED",
+      "brandName": "Neous",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/0/0/00048a04-red_1.jpg",
+        "height": 850,
+        "gender": null,
+        "width": 607
+      },
+      "id": 907065,
+      "discountPercentage": "% 10"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Paloma clutch",
+      "originalPrice": "6,300 AED",
+      "salePrice": "5,229 AED",
+      "brandName": "Christian Louboutin",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/1/2/1255219bg71_1.jpg",
+        "height": 850,
+        "gender": null,
+        "width": 607
+      },
+      "id": 872748,
+      "discountPercentage": "% 17"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Lido slippers",
+      "originalPrice": "3,250 AED",
+      "salePrice": "2,925 AED",
+      "brandName": "Saint Laurent",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/2/825329aac4b2094_1.jpg",
+        "gender": null,
+        "height": 850,
+        "width": 607
+      },
+      "id": 899364,
+      "discountPercentage": "% 10"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Hi Star suede sneakers",
+      "originalPrice": "2,630 AED",
+      "salePrice": "1,998 AED",
+      "brandName": "Golden Goose",
+      "image": {
+        "height": 850,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/g/w/gwf00118.f005857.25726_1.jpg",
+        "width": 607
+      },
+      "id": 903424,
+      "discountPercentage": "% 24"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "320s sneakers",
+      "originalPrice": "900 AED",
+      "salePrice": "693 AED",
+      "brandName": "SOL3MATES",
+      "image": {
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/s/3/s3001-tanwht_1.jpg",
+        "height": 850,
+        "width": 607
+      },
+      "id": 902561,
+      "discountPercentage": "% 23"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Bamboo triple jump small tote bag",
+      "originalPrice": "1,570 AED",
+      "salePrice": "1,334 AED",
+      "brandName": "Dragon Diffusion",
+      "image": {
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/8/8811-nranja_1.jpg",
+        "width": 607,
+        "gender": null
+      },
+      "id": 895716,
+      "discountPercentage": "% 15"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "The Happy Cord Charm bracelet",
+      "originalPrice": "290 AED",
+      "salePrice": "261 AED",
+      "brandName": "Roxanne Assoulin",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/r/x/rxs25b104e-hrt-red_1.jpg",
+        "width": 607,
+        "height": 850,
+        "gender": null
+      },
+      "id": 899915,
+      "discountPercentage": "% 10"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Horsebit platform sandals",
+      "originalPrice": "4,500 AED",
+      "salePrice": "3,915 AED",
+      "brandName": "Gucci",
+      "image": {
+        "height": 850,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/7/9/795224c9d006207_1.jpg",
+        "width": 607
+      },
+      "id": 901779,
+      "discountPercentage": "% 13"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Hourglass top handle bag",
+      "originalPrice": "6,200 AED",
+      "salePrice": "4,960 AED",
+      "brandName": "Balenciaga",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/8340402abwd6036_1.jpg",
+        "height": 850,
+        "gender": null
+      },
+      "id": 892124,
+      "discountPercentage": "% 20"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Bamboo triple jump small tote bag",
+      "originalPrice": "1,570 AED",
+      "salePrice": "1,114 AED",
+      "brandName": "Dragon Diffusion",
+      "image": {
+        "width": 607,
+        "gender": null,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/8/8811-bordo_1.jpg"
+      },
+      "id": 895709,
+      "discountPercentage": "% 29"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Athena Mary Jane espadrilles",
+      "originalPrice": "480 AED",
+      "salePrice": "432 AED",
+      "brandName": "Luna",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/a/t/athena-1727_1.jpg",
+        "gender": null,
+        "width": 607,
+        "height": 850
+      },
+      "id": 904146,
+      "discountPercentage": "% 10"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Braided raffia flats",
+      "originalPrice": "3,000 AED",
+      "salePrice": "1,500 AED",
+      "brandName": "Dolce&Gabbana",
+      "image": {
+        "width": 607,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/q/cq0646an2178b218_1.jpg",
+        "height": 850
+      },
+      "id": 899797,
+      "discountPercentage": "% 50"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "PRE-LAUNCH"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Viv' Skate small shopping bag",
+      "originalPrice": "6,620 AED",
+      "salePrice": "4,435 AED",
+      "brandName": "Roger Vivier",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/r/b/rbwaoka2201s1f-1l54_1.jpg",
+        "gender": null,
+        "width": 607,
+        "height": 850
+      },
+      "id": 899412,
+      "discountPercentage": "% 33"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Capri satin clutch",
+      "originalPrice": "6,800 AED",
+      "salePrice": "5,440 AED",
+      "brandName": "Manolo Blahnik",
+      "image": {
+        "gender": null,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/1/0/100081-drk-bei-stn-rc_1.jpg",
+        "height": 850
+      },
+      "id": 901033,
+      "discountPercentage": "% 20"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Crystal-embellished wedge sandals",
+      "originalPrice": "5,520 AED",
+      "salePrice": "4,471 AED",
+      "brandName": "René Caovilla",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/1/c12499-080-r001v104_1.jpg"
+      },
+      "id": 904129,
+      "discountPercentage": "% 19"
+    }
+  ],
+  "pagination": {
+    "totalCount": 493,
+    "page": 4,
+    "size": 20
+  }
+}

@@ -1,0 +1,389 @@
+{
+  "title": "Case Study",
+  "products": [
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Diamond S tote bag",
+      "originalPrice": "5,300 AED",
+      "salePrice": "3,922 AED",
+      "brandName": "Jimmy Choo",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/j/0/j000178442_1.jpg",
+        "gender": null,
+        "width": 607,
+        "height": 850
+      },
+      "id": 908290,
+      "discountPercentage": "% 26"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Drawstring L tote bag",
+      "originalPrice": "3,050 AED",
+      "salePrice": "2,592 AED",
+      "brandName": "Jimmy Choo",
+      "image": {
+        "gender": null,
+        "height": 850,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/j/0/j000178766_1.jpg"
+      },
+      "id": 908289,
+      "discountPercentage": "% 15"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Diamond Hobo S bag",
+      "originalPrice": "4,200 AED",
+      "salePrice": "2,436 AED",
+      "brandName": "Jimmy Choo",
+      "image": {
+        "width": 607,
+        "gender": null,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/j/0/j000176334_1.jpg"
+      },
+      "id": 908288,
+      "discountPercentage": "% 42"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Callie mini bag",
+      "originalPrice": "9,700 AED",
+      "salePrice": "6,595 AED",
+      "brandName": "Jimmy Choo",
+      "image": {
+        "width": 607,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/j/0/j000176569_1.jpg",
+        "height": 850
+      },
+      "id": 908287,
+      "discountPercentage": "% 32"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Emmie clutch bag",
+      "originalPrice": "3,400 AED",
+      "salePrice": "2,312 AED",
+      "brandName": "Jimmy Choo",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/j/0/j000178100_1.jpg",
+        "width": 607,
+        "gender": null,
+        "height": 850
+      },
+      "id": 908286,
+      "discountPercentage": "% 32"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Diamond Hobo M bag",
+      "originalPrice": "5,500 AED",
+      "salePrice": "3,905 AED",
+      "brandName": "Jimmy Choo",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/j/0/j000176330_1.jpg"
+      },
+      "id": 908285,
+      "discountPercentage": "% 29"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Cinch M bag",
+      "originalPrice": "7,900 AED",
+      "salePrice": "5,056 AED",
+      "brandName": "Jimmy Choo",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/j/0/j000177026_1.jpg",
+        "height": 850,
+        "width": 607,
+        "gender": null
+      },
+      "id": 908284,
+      "discountPercentage": "% 36"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Cinch M bag",
+      "originalPrice": "7,900 AED",
+      "salePrice": "4,424 AED",
+      "brandName": "Jimmy Choo",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/j/0/j000176280_1.jpg",
+        "gender": null,
+        "height": 850,
+        "width": 607
+      },
+      "id": 908283,
+      "discountPercentage": "% 44"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Softbit large shoulder bag",
+      "originalPrice": "13,050 AED",
+      "salePrice": "9,135 AED",
+      "brandName": "Gucci",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/837466aaeao1602_1.jpg",
+        "gender": null,
+        "width": 607,
+        "height": 850
+      },
+      "id": 907532,
+      "discountPercentage": "% 30"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Dionysus medium shoulder bag",
+      "originalPrice": "14,000 AED",
+      "salePrice": "7,840 AED",
+      "brandName": "Gucci",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/7/9/795005aaeao2845_1.jpg",
+        "height": 850,
+        "gender": null,
+        "width": 607
+      },
+      "id": 907531,
+      "discountPercentage": "% 44"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Calfskin luggage tag",
+      "originalPrice": "1,600 AED",
+      "salePrice": "1,008 AED",
+      "brandName": "Dolce&Gabbana",
+      "image": {
+        "gender": null,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/b/i/bi3417a9s2580004_1.jpg",
+        "height": 850
+      },
+      "id": 907520,
+      "discountPercentage": "% 37"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Calfskin luggage tag",
+      "originalPrice": "1,600 AED",
+      "salePrice": "1,248 AED",
+      "brandName": "Dolce&Gabbana",
+      "image": {
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/b/i/bi3417a9s258z093_1.jpg",
+        "gender": null,
+        "width": 607
+      },
+      "id": 907519,
+      "discountPercentage": "% 22"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Bay By Bay ballerina sneakers",
+      "originalPrice": "3,100 AED",
+      "salePrice": "2,449 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/s/ws0lh9inab9q_1.jpg",
+        "height": 850,
+        "width": 607
+      },
+      "id": 907517,
+      "discountPercentage": "% 21"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Royal sandals",
+      "originalPrice": "4,500 AED",
+      "salePrice": "3,825 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/s/ws0lu8ruri8m_1.jpg",
+        "width": 607,
+        "gender": null
+      },
+      "id": 907516,
+      "discountPercentage": "% 15"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Viva Superstar raffia pouch",
+      "originalPrice": "2,850 AED",
+      "salePrice": "1,453 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "height": 850,
+        "gender": null,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/p/wp0ar2nqaex9_1.jpg"
+      },
+      "id": 907515,
+      "discountPercentage": "% 49"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Fawcette platform sandals",
+      "originalPrice": "4,500 AED",
+      "salePrice": "3,285 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/s/ws0mi1dhurdx_1.jpg",
+        "height": 850,
+        "gender": null
+      },
+      "id": 907514,
+      "discountPercentage": "% 27"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Fawcette platform sandals",
+      "originalPrice": "4,500 AED",
+      "salePrice": "2,655 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/s/ws0mi1zjm098_1.jpg",
+        "gender": null,
+        "height": 850
+      },
+      "id": 907513,
+      "discountPercentage": "% 41"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Quiltie 67 wallet",
+      "originalPrice": "2,450 AED",
+      "salePrice": "2,425 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "gender": null,
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/p/wp0as4micgf9_1.jpg"
+      },
+      "id": 907512,
+      "discountPercentage": "% 1"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Quiltie 67 cardholder",
+      "originalPrice": "1,650 AED",
+      "salePrice": "1,088 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/p/wp0as1micgf9_1.jpg",
+        "height": 850,
+        "gender": null
+      },
+      "id": 907511,
+      "discountPercentage": "% 34"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Kya clutch bag",
+      "originalPrice": "3,100 AED",
+      "salePrice": "3,100 AED",
+      "brandName": "Jimmy Choo",
+      "image": {
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/j/0/j000177475_1.jpg",
+        "width": 607,
+        "gender": null
+      },
+      "id": 907497
+    }
+  ],
+  "pagination": {
+    "totalCount": 493,
+    "page": 18,
+    "size": 20
+  }
+}

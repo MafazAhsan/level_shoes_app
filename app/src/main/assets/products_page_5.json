@@ -1,0 +1,399 @@
+{
+  "title": "Case Study",
+  "products": [
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Antilo sandals",
+      "originalPrice": "3,810 AED",
+      "salePrice": "2,362 AED",
+      "brandName": "Alevì Milano",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/l/2/l25sc014-u-1204b79-blagol_1.jpg",
+        "height": 850,
+        "gender": null,
+        "width": 607
+      },
+      "id": 904302,
+      "discountPercentage": "% 38"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Demi-lune Re-Nylon shoulder bag",
+      "originalPrice": "7,200 AED",
+      "salePrice": "7,200 AED",
+      "brandName": "Prada",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/1/b/1bh222noor064f0002v_1.jpg",
+        "gender": null
+      },
+      "id": 899330
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "ONLINE EXCLUSIVE"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "The Leather small tote bag",
+      "originalPrice": "2,350 AED",
+      "salePrice": "1,880 AED",
+      "brandName": "Marc Jacobs",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/h/0/h009l01sp21-533_1.jpg",
+        "gender": null,
+        "height": 850,
+        "width": 607
+      },
+      "id": 843126,
+      "discountPercentage": "% 20"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Interlocking G rubber slide sandals",
+      "originalPrice": "2,150 AED",
+      "salePrice": "1,505 AED",
+      "brandName": "Gucci",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/7/8/780307j87005316_1.jpg",
+        "width": 607,
+        "height": 850,
+        "gender": null
+      },
+      "id": 901777,
+      "discountPercentage": "% 30"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Flower sandals",
+      "originalPrice": "3,300 AED",
+      "salePrice": "1,683 AED",
+      "brandName": "Chloé",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/chc25u09usg-24l_1.jpg",
+        "gender": null,
+        "width": 607,
+        "height": 850
+      },
+      "id": 890633,
+      "discountPercentage": "% 49"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Sicily elongated handbag",
+      "originalPrice": "7,000 AED",
+      "salePrice": "7,000 AED",
+      "brandName": "Dolce&Gabbana",
+      "image": {
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/b/b/bb7652b100180414_1.jpg",
+        "width": 607,
+        "gender": null
+      },
+      "id": 903641
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Hourglass small flap bag",
+      "originalPrice": "8,890 AED",
+      "salePrice": "7,556 AED",
+      "brandName": "Balenciaga",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/2/8285222abq81000_1.jpg",
+        "height": 850,
+        "gender": null
+      },
+      "id": 902614,
+      "discountPercentage": "% 15"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Leather mules",
+      "originalPrice": "4,100 AED",
+      "salePrice": "4,100 AED",
+      "brandName": "Prada",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/1/i/1i975nb055070f0002f_1.jpg"
+      },
+      "id": 903622
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Belle Vivier slingback pumps",
+      "originalPrice": "4,000 AED",
+      "salePrice": "3,920 AED",
+      "brandName": "Roger Vivier",
+      "image": {
+        "gender": null,
+        "height": 850,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/r/v/rvw00641670j9u-1v25_1.jpg"
+      },
+      "id": 899312,
+      "discountPercentage": "% 2"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Dionysus chain wallet",
+      "originalPrice": "7,600 AED",
+      "salePrice": "3,876 AED",
+      "brandName": "Gucci",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/837373aaeao4928_1.jpg",
+        "gender": null
+      },
+      "id": 903850,
+      "discountPercentage": "% 49"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Sicily elongated handbag",
+      "originalPrice": "7,000 AED",
+      "salePrice": "3,500 AED",
+      "brandName": "Dolce&Gabbana",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/b/b/bb7652b10018m073_1.jpg",
+        "gender": null,
+        "height": 850
+      },
+      "id": 903642,
+      "discountPercentage": "% 50"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Interlocking G rubber slide sandals",
+      "originalPrice": "2,150 AED",
+      "salePrice": "1,913 AED",
+      "brandName": "Gucci",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/7/8/780307j87006207_1.jpg"
+      },
+      "id": 901778,
+      "discountPercentage": "% 11"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Jelly sandals",
+      "originalPrice": "2,300 AED",
+      "salePrice": "2,116 AED",
+      "brandName": "Chloé",
+      "image": {
+        "height": 850,
+        "gender": null,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/chc25u09vrq-260_1.jpg"
+      },
+      "id": 898319,
+      "discountPercentage": "% 8"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Totissima medium reversible tote bag",
+      "originalPrice": "9,900 AED",
+      "salePrice": "7,029 AED",
+      "brandName": "Gucci",
+      "image": {
+        "gender": null,
+        "height": 850,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/839112aafeq2743_1.jpg"
+      },
+      "id": 903467,
+      "discountPercentage": "% 29"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Mariner Re-Nylon small bucket bag",
+      "originalPrice": "8,200 AED",
+      "salePrice": "6,232 AED",
+      "brandName": "Prada",
+      "image": {
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/1/b/1be082ooo2hg8f0134v_1.jpg",
+        "gender": null,
+        "width": 607
+      },
+      "id": 891128,
+      "discountPercentage": "% 24"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Rockstud sandals",
+      "originalPrice": "3,400 AED",
+      "salePrice": "1,904 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/s/ws0c47jxhr7w_1.jpg",
+        "gender": null
+      },
+      "id": 903440,
+      "discountPercentage": "% 44"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Horsebit platform sandals",
+      "originalPrice": "5,350 AED",
+      "salePrice": "5,296 AED",
+      "brandName": "Gucci",
+      "image": {
+        "height": 850,
+        "width": 607,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/834420aaexm3706_1.jpg"
+      },
+      "id": 902622,
+      "discountPercentage": "% 1"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Demi-lune Re-Nylon shoulder bag",
+      "originalPrice": "7,200 AED",
+      "salePrice": "6,336 AED",
+      "brandName": "Prada",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/1/b/1bh222noor064f077gv_1.jpg"
+      },
+      "id": 899333,
+      "discountPercentage": "% 12"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Di Folio shoulder bag",
+      "originalPrice": "7,130 AED",
+      "salePrice": "5,418 AED",
+      "brandName": "Tod's",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/x/b/xbwdbmet200rors202_1.jpg",
+        "gender": null
+      },
+      "id": 891117,
+      "discountPercentage": "% 24"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Ebakmu mules",
+      "originalPrice": "3,300 AED",
+      "salePrice": "1,683 AED",
+      "brandName": "Manolo Blahnik",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/1/0/100794-dbrw-2079-nap-70_1.jpg"
+      },
+      "id": 892100,
+      "discountPercentage": "% 49"
+    }
+  ],
+  "pagination": {
+    "totalCount": 493,
+    "page": 5,
+    "size": 20
+  }
+}

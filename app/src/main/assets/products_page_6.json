@@ -1,0 +1,435 @@
+{
+  "title": "Case Study",
+  "products": [
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Daryl sandals",
+      "originalPrice": "1,260 AED",
+      "salePrice": "1,096 AED",
+      "brandName": "Ancient Greek Sandals",
+      "image": {
+        "height": 850,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/d/a/daryl-black_1.jpg",
+        "gender": null
+      },
+      "id": 897624,
+      "discountPercentage": "% 13"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "ONLINE EXCLUSIVE"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Nantucket big basket bag",
+      "originalPrice": "1,940 AED",
+      "salePrice": "1,920 AED",
+      "brandName": "Dragon Diffusion",
+      "image": {
+        "height": 850,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/8/8822-black_1.jpg",
+        "width": 607
+      },
+      "id": 844711,
+      "discountPercentage": "% 1"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Cassandre envelope mini bag",
+      "originalPrice": "7,000 AED",
+      "salePrice": "5,110 AED",
+      "brandName": "Saint Laurent",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/1/819271faea62033_1.jpg",
+        "gender": null,
+        "height": 850
+      },
+      "id": 880867,
+      "discountPercentage": "% 27"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Norah 70 mules",
+      "originalPrice": "3,270 AED",
+      "salePrice": "1,896 AED",
+      "brandName": "Malone Souliers",
+      "image": {
+        "height": 850,
+        "gender": null,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/n/o/norah70-188-camhon_1.jpg"
+      },
+      "id": 899322,
+      "discountPercentage": "% 42"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Bowow slingback pumps",
+      "originalPrice": "4,400 AED",
+      "salePrice": "2,816 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/s/ws0mx5ddtgf9_1.jpg",
+        "gender": null,
+        "width": 607
+      },
+      "id": 901762,
+      "discountPercentage": "% 36"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Woody small jelly tote bag",
+      "originalPrice": "5,100 AED",
+      "salePrice": "2,703 AED",
+      "brandName": "Chloé",
+      "image": {
+        "height": 850,
+        "gender": null,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/ch25us397p70-26y_1.jpg"
+      },
+      "id": 898733,
+      "discountPercentage": "% 47"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "EXCLUSIVE"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Rayne clutch",
+      "originalPrice": "1,250 AED",
+      "salePrice": "1,150 AED",
+      "brandName": "Loeffler Randall",
+      "image": {
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/r/a/rayne-pls-natrl_1.jpg",
+        "height": 850,
+        "width": 607
+      },
+      "id": 884249,
+      "discountPercentage": "% 8"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Anok lace slingback pumps",
+      "originalPrice": "4,090 AED",
+      "salePrice": "2,045 AED",
+      "brandName": "Amina Muaddi",
+      "image": {
+        "gender": null,
+        "height": 850,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/a/n/anoklacesling105-laclat_1.jpg"
+      },
+      "id": 899337,
+      "discountPercentage": "% 50"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Athena Mary Jane espadrilles",
+      "originalPrice": "480 AED",
+      "salePrice": "465 AED",
+      "brandName": "Luna",
+      "image": {
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/a/t/athena-2025_1.jpg",
+        "gender": null,
+        "height": 850
+      },
+      "id": 904148,
+      "discountPercentage": "% 3"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "ONLINE EXCLUSIVE"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Color Therapy® The Big Set bracelets",
+      "originalPrice": "580 AED",
+      "salePrice": "388 AED",
+      "brandName": "Roxanne Assoulin",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/r/x/rxh20b101b-pink_1.jpg"
+      },
+      "id": 837575,
+      "discountPercentage": "% 33"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Wander matelassé hobo mini-bag",
+      "originalPrice": "8,300 AED",
+      "salePrice": "7,470 AED",
+      "brandName": "Miu Miu",
+      "image": {
+        "height": 850,
+        "width": 607,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/5/b/5bp078oooan88f0k57v_1.jpg"
+      },
+      "id": 903844,
+      "discountPercentage": "% 10"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Isla slide sandals",
+      "originalPrice": "3,300 AED",
+      "salePrice": "1,650 AED",
+      "brandName": "Chloé",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/c/h/chc25u10nrg-243_1.jpg",
+        "width": 607,
+        "height": 850,
+        "gender": null
+      },
+      "id": 899832,
+      "discountPercentage": "% 50"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "PRE-LAUNCH"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Wedge sandals",
+      "originalPrice": "4,680 AED",
+      "salePrice": "2,854 AED",
+      "brandName": "Roger Vivier",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/r/v/rvw73438660ubc-u800_1.jpg",
+        "gender": null
+      },
+      "id": 899318,
+      "discountPercentage": "% 39"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "3.5 raffia shoulder bag",
+      "originalPrice": "6,100 AED",
+      "salePrice": "3,172 AED",
+      "brandName": "Dolce&Gabbana",
+      "image": {
+        "height": 850,
+        "gender": null,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/b/b/bb7598ac7058w047_1.jpg"
+      },
+      "id": 899352,
+      "discountPercentage": "% 48"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Demi-lune Re-Nylon shoulder bag",
+      "originalPrice": "7,200 AED",
+      "salePrice": "6,048 AED",
+      "brandName": "Prada",
+      "image": {
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/1/b/1bh222noor064f0134v_1.jpg",
+        "width": 607,
+        "gender": null
+      },
+      "id": 899332,
+      "discountPercentage": "% 16"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "VLogo Signature Cherryfic sandals",
+      "originalPrice": "3,750 AED",
+      "salePrice": "3,262 AED",
+      "brandName": "Valentino Garavani",
+      "image": {
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/w/s/ws0mh7nnx32h_1.jpg",
+        "width": 607,
+        "gender": null
+      },
+      "id": 888170,
+      "discountPercentage": "% 13"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Tree Runner Go sneakers",
+      "originalPrice": "480 AED",
+      "salePrice": "451 AED",
+      "brandName": "Allbirds",
+      "image": {
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/a/1/a11358-hninwh_1.jpg",
+        "width": 607,
+        "gender": null
+      },
+      "id": 890598,
+      "discountPercentage": "% 6"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "370 sneakers",
+      "originalPrice": "600 AED",
+      "salePrice": "540 AED",
+      "brandName": "New Balance",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/u/3/u370ag-428_1.jpg"
+      },
+      "id": 896418,
+      "discountPercentage": "% 10"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Lynn ballet espadrilles",
+      "originalPrice": "540 AED",
+      "salePrice": "405 AED",
+      "brandName": "Michael Kors",
+      "image": {
+        "gender": null,
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/4/0/40s5lyfp2d-085_1.jpg"
+      },
+      "id": 895557,
+      "discountPercentage": "% 25"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Stars beach ballerinas",
+      "originalPrice": "320 AED",
+      "salePrice": "195 AED",
+      "brandName": "MONFARADI MARE",
+      "image": {
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/m/m/mmbeachballerina-gold_1.jpg",
+        "gender": null,
+        "width": 607
+      },
+      "id": 897684,
+      "discountPercentage": "% 39"
+    }
+  ],
+  "pagination": {
+    "totalCount": 493,
+    "page": 6,
+    "size": 20
+  }
+}

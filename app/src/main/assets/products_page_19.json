@@ -1,0 +1,393 @@
+{
+  "title": "Case Study",
+  "products": [
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Sweetie clutch bag",
+      "originalPrice": "3,950 AED",
+      "salePrice": "2,804 AED",
+      "brandName": "Jimmy Choo",
+      "image": {
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/j/0/j000176552_1.jpg",
+        "width": 607,
+        "height": 850
+      },
+      "id": 907496,
+      "discountPercentage": "% 29"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Cinch S bag",
+      "originalPrice": "5,000 AED",
+      "salePrice": "3,150 AED",
+      "brandName": "Jimmy Choo",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/j/0/j000178403_1.jpg",
+        "gender": null,
+        "height": 850,
+        "width": 607
+      },
+      "id": 907495,
+      "discountPercentage": "% 37"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Kya clutch bag",
+      "originalPrice": "2,850 AED",
+      "salePrice": "2,194 AED",
+      "brandName": "Jimmy Choo",
+      "image": {
+        "width": 607,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/j/0/j000177472_1.jpg",
+        "height": 850
+      },
+      "id": 907494,
+      "discountPercentage": "% 23"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Cinch S bag",
+      "originalPrice": "5,000 AED",
+      "salePrice": "4,250 AED",
+      "brandName": "Jimmy Choo",
+      "image": {
+        "gender": null,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/j/0/j000178401_1.jpg",
+        "height": 850
+      },
+      "id": 907493,
+      "discountPercentage": "% 15"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Cinch M bag",
+      "originalPrice": "8,000 AED",
+      "salePrice": "7,680 AED",
+      "brandName": "Jimmy Choo",
+      "image": {
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/j/0/j000177027_1.jpg",
+        "width": 607,
+        "height": 850
+      },
+      "id": 907492,
+      "discountPercentage": "% 4"
+    },
+    {
+      "badges": [
+        {
+          "text": "★"
+        },
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Kira Clover long necklace",
+      "originalPrice": "1,210 AED",
+      "salePrice": "907 AED",
+      "brandName": "Tory Burch",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/1/5/157985-720_1.jpg",
+        "gender": null,
+        "width": 607,
+        "height": 850
+      },
+      "id": 907145,
+      "discountPercentage": "% 25"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Iconic metal plaque sunglasses",
+      "originalPrice": "1,980 AED",
+      "salePrice": "1,128 AED",
+      "brandName": "Prada",
+      "image": {
+        "gender": null,
+        "height": 850,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/s/p/sprb56052e24efe20ic_1.jpg"
+      },
+      "id": 907129,
+      "discountPercentage": "% 43"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Prada Symbole sunglasses",
+      "originalPrice": "1,900 AED",
+      "salePrice": "1,121 AED",
+      "brandName": "Prada",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/s/p/sprb18053e17nfe06bc_1.jpg",
+        "gender": null,
+        "height": 850,
+        "width": 607
+      },
+      "id": 907126,
+      "discountPercentage": "% 41"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Prada Symbole sunglasses",
+      "originalPrice": "1,900 AED",
+      "salePrice": "1,615 AED",
+      "brandName": "Prada",
+      "image": {
+        "height": 850,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/s/p/sprb18053e16kfe08zc_1.jpg",
+        "gender": null
+      },
+      "id": 907125,
+      "discountPercentage": "% 15"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Prada Symbole sunglasses",
+      "originalPrice": "1,900 AED",
+      "salePrice": "1,766 AED",
+      "brandName": "Prada",
+      "image": {
+        "height": 850,
+        "gender": null,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/s/p/sprb16050e21df05j2c_1.jpg"
+      },
+      "id": 907124,
+      "discountPercentage": "% 7"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Prada Symbole sunglasses",
+      "originalPrice": "1,900 AED",
+      "salePrice": "1,729 AED",
+      "brandName": "Prada",
+      "image": {
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/s/p/sprb16050e20dfe50qc_1.jpg",
+        "width": 607,
+        "gender": null
+      },
+      "id": 907123,
+      "discountPercentage": "% 9"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Iconic metal plaque sunglasses",
+      "originalPrice": "1,900 AED",
+      "salePrice": "1,577 AED",
+      "brandName": "Prada",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/s/p/sprb15051e16kfe731c_1.jpg",
+        "gender": null,
+        "height": 850,
+        "width": 607
+      },
+      "id": 907121,
+      "discountPercentage": "% 17"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Softbit medium top handle bag",
+      "originalPrice": "11,250 AED",
+      "salePrice": "10,237 AED",
+      "brandName": "Gucci",
+      "image": {
+        "width": 607,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/837467aaeao1602_1.jpg",
+        "gender": null
+      },
+      "id": 907104,
+      "discountPercentage": "% 9"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "GG Marmont 2.0 small shoulder bag",
+      "originalPrice": "10,350 AED",
+      "salePrice": "9,004 AED",
+      "brandName": "Gucci",
+      "image": {
+        "height": 850,
+        "width": 607,
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/837280aae389050_1.jpg"
+      },
+      "id": 907103,
+      "discountPercentage": "% 13"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "GG Marmont 2.0 shoulder bag",
+      "originalPrice": "11,300 AED",
+      "salePrice": "9,605 AED",
+      "brandName": "Gucci",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/837267aae389050_1.jpg",
+        "gender": null,
+        "height": 850,
+        "width": 607
+      },
+      "id": 907102,
+      "discountPercentage": "% 15"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "GG Marmont 2.0 shoulder bag",
+      "originalPrice": "11,300 AED",
+      "salePrice": "6,893 AED",
+      "brandName": "Gucci",
+      "image": {
+        "gender": null,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/837267aae386207_1.jpg",
+        "height": 850,
+        "width": 607
+      },
+      "id": 907101,
+      "discountPercentage": "% 39"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Chunky sneakers",
+      "originalPrice": "3,600 AED",
+      "salePrice": "2,772 AED",
+      "brandName": "Gucci",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/83182520q209745_1.jpg",
+        "width": 607,
+        "height": 850,
+        "gender": null
+      },
+      "id": 907098,
+      "discountPercentage": "% 23"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Square frame sunglasses",
+      "originalPrice": "1,655 AED",
+      "salePrice": "1,456 AED",
+      "brandName": "Gucci",
+      "image": {
+        "gender": null,
+        "width": 607,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/832409j16914246_1.jpg",
+        "height": 850
+      },
+      "id": 907093,
+      "discountPercentage": "% 12"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Square frame sunglasses",
+      "originalPrice": "1,655 AED",
+      "salePrice": "993 AED",
+      "brandName": "Gucci",
+      "image": {
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/8/3/832409j16911012_1.jpg",
+        "width": 607,
+        "height": 850,
+        "gender": null
+      },
+      "id": 907092,
+      "discountPercentage": "% 40"
+    },
+    {
+      "badges": [
+        {
+          "text": "NEW"
+        }
+      ],
+      "name": "Arlee wedge sandals",
+      "originalPrice": "3,150 AED",
+      "salePrice": "2,173 AED",
+      "brandName": "Jimmy Choo",
+      "image": {
+        "gender": null,
+        "height": 850,
+        "url": "https://www.levelshoes.com/media/catalog/product/cache/d6b308721eea44dce854000e2ac7b2ba/j/0/j000176610_1.jpg",
+        "width": 607
+      },
+      "id": 907063,
+      "discountPercentage": "% 31"
+    }
+  ],
+  "pagination": {
+    "totalCount": 493,
+    "page": 19,
+    "size": 20
+  }
+}
